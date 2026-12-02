@@ -21,6 +21,7 @@
   --shadow:0 1px 2px rgba(12,12,13,.05),0 22px 44px -28px rgba(12,12,13,.4);
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--stage-bg);font-family:var(--f-text);color:var(--ink)}
 .viewport{position:fixed;inset:0;overflow:hidden}
 .stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:var(--slide-bg);overflow:hidden;
@@ -155,7 +156,7 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 
 /* S9 close */
 .close{display:grid;grid-template-columns:1fr 520px;gap:80px;align-items:center;height:100%}
-.close h2{font-size:140px}
+.close h2{font-size:92px}
 .me{display:flex;gap:30px;align-items:center;margin-top:60px}
 .me .ph{width:190px;height:190px;border-radius:50%;background:var(--paper) center/cover;box-shadow:var(--shadow);display:grid;place-items:center;font-family:var(--f-display);font-size:64px;font-weight:800;overflow:hidden}
 .me .ph img{width:100%;height:100%;object-fit:cover}
@@ -270,6 +271,38 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 .sc.lime{background:var(--lime)}
 
 
+/* ===== left-to-right entrances ===== */
+[data-in]{opacity:0;transform:translateX(-70px);filter:blur(6px)}
+.slide.on [data-in]{animation:slidein .9s var(--ease-out) forwards;animation-delay:calc(var(--d,0) * 1s + .15s)}
+@keyframes slidein{to{opacity:1;transform:none;filter:none}}
+/* ===== demo video slide ===== */
+.vid-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.vid-head h2{font-size:72px}
+.vid-frame{position:relative;margin:24px auto 0;height:640px;aspect-ratio:16/10;border-radius:30px;overflow:hidden;background:var(--ink);box-shadow:0 0 0 10px var(--paper),var(--shadow)}
+.vid-frame video{width:100%;height:100%;object-fit:contain;display:block;background:var(--ink)}
+.vid-ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--lime);font-family:var(--f-mono);font-size:22px}
+.vid-tags{list-style:none;margin:22px 0 0;padding:0;display:flex;gap:12px;justify-content:center}
+.vid-tags li{font-family:var(--f-mono);font-size:16px;letter-spacing:.06em;padding:9px 16px;border-radius:999px;background:var(--paper);box-shadow:var(--shadow)}
+.vid-tags li:last-child{background:var(--lime)}
+/* ===== results ===== */
+.res{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:50px}
+.rc{border-radius:34px;padding:48px 50px;display:flex;flex-direction:column;gap:18px;min-height:560px;justify-content:space-between}
+.rc.ink .label{color:var(--on-ink)}
+.rc b{font-family:var(--f-display);font-size:170px;font-weight:800;letter-spacing:-.055em;line-height:.9}
+.rc.ink b{color:var(--lime)}
+.rc p{margin:0;font-size:34px;line-height:1.25;max-width:720px}
+.rc .mini{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:var(--f-mono);font-size:17px}
+.rc .mini span{padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor;opacity:.85}
+.rc .mini i{font-style:normal;opacity:.6}
+/* tech simplified */
+.stack .sc{min-height:200px;justify-content:space-between}
+.stack .sc p{font-size:21px}
+.stack .sc b{font-size:34px}
+/* close slide */
+.close .me .ph{width:230px;height:230px;border:8px solid var(--lime)}
+.close .me b{font-size:56px}
+.close .me span{font-size:26px}
+
 @media (prefers-reduced-motion:reduce){.slide,[data-in],[data-pop]{animation:none!important;opacity:1!important;transform:none!important}}
 </style>
 </head>
@@ -365,75 +398,57 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
   </div>
 </section>
 
-<!-- 4 DEMO FACTORY -->
-<section class="slide">
-  <div class="label" data-in>Demo 1 · Zavod</div>
-  <div class="demo">
-    <div class="answer ink" data-in style="--d:.1"><div class="label">TRACE cavabı</div><div class="say">Problem xətlərdə deyil. Üç xətt eyni hava kompressorundan qidalanır və <mark style="color:#0C0C0D;background:var(--lime)">K-2 qurutucusu nasaz olub.</mark></div></div>
-    <div class="money lime" data-pop style="--d:.35"><div class="label" style="color:rgba(12,12,13,.6)">Bu bizə neçəyə başa gəldi</div><b>20 965 ₼</b><p>Qaydalar hesablayıb, LLM yox. Hər rəqəmin mənbəyi var.</p></div>
+<!-- 4 DEMO VIDEO -->
+<section class="slide svid" data-video>
+  <div class="vid-head">
+    <div class="label" data-in>Canlı demo</div>
+    <h2 data-in style="--d:.1">Real app. <mark>Real data üzərində.</mark></h2>
   </div>
-  <div class="chain">
-    <div class="step r" data-in style="--d:.55"><span class="n">1</span><div class="d">Satınalma</div><p>Filtr sifarişi 18 gün gecikir</p></div>
-    <div class="step" data-in style="--d:.65"><span class="n">2</span><div class="d">Texniki xidmət</div><p>Filtr dəyişimi təxirə düşür</p></div>
-    <div class="step" data-in style="--d:.75"><span class="n">3</span><div class="d">Enerji</div><p>Şeh nöqtəsi +3 → +14 °C</p></div>
-    <div class="step" data-in style="--d:.85"><span class="n">4</span><div class="d">İstehsalat</div><p>3 xətt eyni dəqiqədə dayanır</p></div>
-    <div class="step e" data-in style="--d:.95"><span class="n">5</span><div class="d">Keyfiyyət</div><p>2,1 t brak</p></div>
+  <div class="vid-frame" data-in style="--d:.25">
+    <video id="demoVid" src="assets/video/demo.webm" muted playsinline preload="auto"></video>
+    <div class="vid-ph" id="vidPh">Demo videosu: assets/video/demo.webm</div>
   </div>
+  <ul class="vid-tags">
+    <li data-in style="--d:.4">Layihə 360</li><li data-in style="--d:.5">Sual → sübutlu cavab</li><li data-in style="--d:.6">Kağız → OCR → baza</li><li data-in style="--d:.7">Bazalar və məxfi sahələr</li>
+  </ul>
 </section>
 
-<!-- 5 DEMO MINISTRY -->
-<section class="slide">
-  <div class="label" data-in>Demo 2 · Nazirlik</div>
-  <div class="demo">
-    <div class="answer ink" data-in style="--d:.1"><div class="label">TRACE cavabı</div><div class="say">Təşviq alan şirkətlərdən <mark style="color:#0C0C0D;background:var(--lime)">3-ü öhdəliyini yerinə yetirmir.</mark> Bunu heç bir departament tək görə bilmirdi.</div></div>
-    <div class="money lime" data-pop style="--d:.35"><div class="label" style="color:rgba(12,12,13,.6)">Risk altındakı güzəşt</div><b style="font-size:118px">1,05 mln ₼</b><p>Reyestr × Vergi × Monitorinq aktı (kağız)</p></div>
-  </div>
-  <table class="flags" data-in style="--d:.6">
-    <tr><th>Şirkət (uydurma)</th><th>Öhdəlik</th><th>Aşkarlanan</th><th style="text-align:right">Güzəşt</th></tr>
-    <tr><td><b>Abşeron Tekstil</b></td><td>4 mln ₼ · 85 iş yeri</td><td class="gap">12 işçi · investisiya 38%</td><td class="v">612 000 ₼</td></tr>
-    <tr><td><b>Sumqayıt Metal</b></td><td>Avadanlıq 5 il satılmamalı</td><td class="gap">Pres satılıb (e-qaimə)</td><td class="v">290 000 ₼</td></tr>
-    <tr><td><b>Gəncə Aqro Emal</b></td><td>40 iş yeri</td><td class="gap">31 işçi</td><td class="v">148 000 ₼</td></tr>
-  </table>
-</section>
-
-<!-- 6 PROJECT 360 + PAPER -->
-<section class="slide">
-  <div class="label" data-in>Bir klikdə</div>
-  <div class="two">
-    <div class="panel" data-in style="--d:.1;padding:40px">
-      <h3 style="font-size:56px">Layihə 360</h3>
-      <p class="lead" style="font-size:24px;margin:10px 0 10px">Xətt-4 genişləndirmə · 64%</p>
-      <div class="lane"><b>Maliyyə</b><span>Kredit tranşı təsdiqləndi</span><span class="dd">3 gün</span></div>
-      <div class="lane hot"><b>Hüquq</b><span>Məhkəmə iclası 04.12</span><span class="dd urg">2 gün</span></div>
-      <div class="lane"><b>Texniki</b><span>Podratçı gəlir</span><span class="dd urg">Sabah</span></div>
-      <div class="lane hot"><b>Satınalma</b><span>Panel 6 gün gecikir</span><span class="dd">4 gün</span></div>
+<!-- 5 RESULTS -->
+<section class="slide sres">
+  <div class="label" data-in>Nəticə</div>
+  <h2 data-in style="--d:.1;font-size:92px;margin-top:14px">Gizli problem, <mark>manatla.</mark></h2>
+  <div class="res">
+    <div class="rc ink" data-in style="--d:.3">
+      <span class="label">Zavod</span>
+      <b>20 965 ₼</b>
+      <p>3 xətt eyni anda dayandı. Səbəb: 18 gün gecikən filtr sifarişi.</p>
+      <div class="mini"><span>Satınalma</span><i>→</i><span>Texniki</span><i>→</i><span>Enerji</span><i>→</i><span>İstehsalat</span></div>
     </div>
-    <div class="panel" data-in style="--d:.3;padding:40px">
-      <h3 style="font-size:56px">Kağız → bilik</h3>
-      <div class="ocr">
-        <div class="paper"><b>MƏHKƏMƏ İCLASI<br>HAQQINDA BİLDİRİŞ</b><br>İş № 2-1/447/2026<br>Layihə: Xətt-4<br>İclas: 04.12.2026<br>Saat: 11:00</div>
-        <ol class="steps"><li><i>1</i>Telefonla şəkil</li><li><i>2</i>OCR mətni tanıyır · 95%</li><li><i>3</i>Sahələr çıxarılır</li><li><i>4</i>İnsan təsdiqləyir</li><li><i>5</i>Hüquq bazasına yazılır</li></ol>
-      </div>
+    <div class="rc lime" data-in style="--d:.5">
+      <span class="label" style="color:rgba(12,12,13,.6)">Nazirlik</span>
+      <b>1,05 mln ₼</b>
+      <p>20 şirkətdən 3-ü təşviq öhdəliyini pozur. Heç bir şöbə bunu tək görmürdü.</p>
+      <div class="mini"><span>İnvestisiya</span><i>×</i><span>Vergi</span><i>×</i><span>Monitorinq (kağız)</span></div>
     </div>
   </div>
 </section>
 
-<!-- 7 TECH -->
+<!-- 6 TECH -->
 <section class="slide stech">
   <div class="label" data-in>Texnologiya</div>
-  <h2 data-in style="--d:.1;font-size:84px;margin-top:12px">Federativ agentic RAG — <mark>nə ilə qurulub</mark></h2>
-  <div class="pipeline" data-in style="--d:.25">
-    <div><i>1</i>Sual</div><em></em><div><i>2</i>Orkestrator plan qurur</div><em></em><div><i>3</i>Agentlər paralel oxuyur</div><em></em><div><i>4</i>Hibrid axtarış</div><em></em><div><i>5</i>Qaydalar hesablayır</div><em></em><div class="hl"><i>6</i>LLM izah + istinad</div><em></em><div><i>7</i>Keş</div>
+  <h2 data-in style="--d:.1;font-size:84px;margin-top:12px">Federativ <mark>agentic RAG</mark></h2>
+  <div class="pipeline">
+    <div data-in style="--d:.2"><i>1</i>Sual</div><em data-in style="--d:.25"></em><div data-in style="--d:.3"><i>2</i>Orkestrator</div><em data-in style="--d:.35"></em><div data-in style="--d:.4"><i>3</i>Agentlər</div><em data-in style="--d:.45"></em><div data-in style="--d:.5"><i>4</i>Hibrid axtarış</div><em data-in style="--d:.55"></em><div data-in style="--d:.6"><i>5</i>Qaydalar</div><em data-in style="--d:.65"></em><div class="hl" data-in style="--d:.7"><i>6</i>GPT-5 mini izah</div><em data-in style="--d:.75"></em><div data-in style="--d:.8"><i>7</i>Keş</div>
   </div>
   <div class="stack">
-    <div class="sc ink" data-in style="--d:.35"><span class="k">LLM · cavab</span><b>OpenAI gpt-5-mini</b><p>Sualı anlayır, yalnız tapılan sübut əsasında izah yazır, hər cümləyə [db#sətir] istinadı qoyur. Model dəyişdirilə bilir: Gemini, Claude və ya lokal Llama/Qwen.</p></div>
-    <div class="sc" data-in style="--d:.42"><span class="k">Embedding · vektor</span><b>text-embedding-3-small</b><p>Hibrid axtarış: 0,65 vektor + 0,35 açar söz. Açar yoxdursa lokal TF-IDF (söz + 3-qram), kosinus oxşarlığı.</p></div>
-    <div class="sc" data-in style="--d:.49"><span class="k">Agentlər</span><b>Read-only gateway</b><p>Hər departament öz bazası və öz agenti. Məxfi sütunlar (maaş, qiymət, VÖEN) agentə və indeksə düşmür. Real sistemdə: MCP server.</p></div>
-    <div class="sc" data-in style="--d:.56"><span class="k">Hesablama</span><b>Deterministik qaydalar</b><p>Xərc, öhdəlik, gecikmə günləri kodla hesablanır. LLM rəqəm yaratmır, yalnız izah edir.</p></div>
-    <div class="sc" data-in style="--d:.63"><span class="k">OCR</span><b>Tesseract.js 5 · aze+eng</b><p>Brauzerdə işləyir. Sahələr regex ilə çıxarılır, etibarlılıq &lt; 85% olanda insan təsdiqi tələb olunur.</p></div>
-    <div class="sc" data-in style="--d:.70"><span class="k">Keş</span><b>Cavab + embedding keşi</b><p>Açar: sual + iş sahəsi + data versiyası + model. Mənbə dəyişəndə keş avtomatik silinir.</p></div>
-    <div class="sc" data-in style="--d:.77"><span class="k">Keyfiyyət</span><b>20 qızıl sual · 20/20</b><p>Gözlənilən mənbə sətirləri ilə yoxlanır: mənbə dəqiqliyi, rəqəmin sabitliyi, "tapılmadı" davranışı, gecikmə.</p></div>
-    <div class="sc lime" data-in style="--d:.84"><span class="k">Data · deploy</span><b>13 baza · ~470 sətir</b><p>Sintetik, hər departament ayrı JSON. Frontend HTML/JS, GitHub Pages. Real: PostgreSQL + RLS, on-prem.</p></div>
+    <div class="sc ink" data-in style="--d:.9"><span class="k">LLM</span><b>OpenAI gpt-5-mini</b><p>Yalnız tapılan sübutla izah yazır</p></div>
+    <div class="sc" data-in style="--d:1.0"><span class="k">Vektor</span><b>text-embedding-3-small</b><p>+ açar söz = hibrid axtarış</p></div>
+    <div class="sc" data-in style="--d:1.1"><span class="k">Agentlər</span><b>Read-only</b><p>Məxfi sütunlar bazadan çıxmır</p></div>
+    <div class="sc" data-in style="--d:1.2"><span class="k">Hesablama</span><b>Deterministik</b><p>Rəqəmi kod hesablayır, LLM yox</p></div>
+    <div class="sc" data-in style="--d:1.3"><span class="k">OCR</span><b>Tesseract · aze</b><p>Kağız → mətn → insan təsdiqi</p></div>
+    <div class="sc" data-in style="--d:1.4"><span class="k">Keş</span><b>Versiyalı keş</b><p>Mənbə dəyişəndə özü silinir</p></div>
+    <div class="sc" data-in style="--d:1.5"><span class="k">Keyfiyyət</span><b>20/20 test</b><p>Mənbə dəqiqliyi ölçülür</p></div>
+    <div class="sc lime" data-in style="--d:1.6"><span class="k">Real sistem</span><b>MCP + on-prem</b><p>Hər şöbə = bir MCP server</p></div>
   </div>
 </section>
 
@@ -457,7 +472,7 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
     <div>
       <div class="label" data-in>TRACE</div>
       <h2 data-in style="--d:.1;margin-top:20px">Sual məlumata gedir.<br><mark>Cavab sübutla qayıdır.</mark></h2>
-      <div class="me" data-in style="--d:.4"><div class="ph" id="photo">P</div><div><b>Punhan Gulubayli</b><span>AI Engineer · TRACE</span></div></div>
+      <div class="me" data-in style="--d:.4"><div class="ph" id="photo"><img src="assets/me.png" alt="Pünhan Qulubəyli"></div><div><b>Pünhan Qulubəyli</b><span>AI Engineer · TRACE</span></div></div>
     </div>
     <div class="qr panel" data-pop style="--d:.5"><div id="qrbox"></div><p>Özünüz yoxlayın<br><span id="qrurl" style="color:var(--muted);font-size:15px"></span></p></div>
   </div>
@@ -470,7 +485,7 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 <script>
 /* ==== CONFIG: deploy linki hazır olanda bura yazın ==== */
 const DEMO_URL = 'https://punhangulubayli.github.io/trace/';
-const PHOTO = 'assets/me.jpg';   // şəklinizi bu adla assets qovluğuna qoyun
+const PHOTO = 'assets/me.png';   // şəklinizi bu adla assets qovluğuna qoyun
 
 const stage=document.getElementById('stage');
 function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`;}
@@ -499,7 +514,7 @@ addEventListener('keydown',e=>{
 });
 addEventListener('click',e=>{ if(e.clientX>innerWidth/2) next(); else prev(); });
 
-function onEnter(s){ if(s.hasAttribute('data-scene')) playScene(); if(s.classList.contains('st')) treeIdle(); }
+function onEnter(s){ document.querySelectorAll('video').forEach(v=>{v.pause();}); if(s.hasAttribute('data-video')){const v=document.getElementById('demoVid'); if(v&&v.readyState>0){v.currentTime=0;v.play().catch(()=>{});}} if(s.hasAttribute('data-scene')) playScene(); if(s.classList.contains('st')) treeIdle(); }
 function onStep(s){ if(s.classList.contains('st')) qaLoop(); }
 
 /* ===== S2: 10-second scene ===== */
@@ -574,6 +589,7 @@ async function qaLoop(){
   }
 }
 
+const dv=document.getElementById('demoVid'); if(dv){dv.addEventListener('loadeddata',()=>{document.getElementById('vidPh').hidden=true; if(slides[cur].hasAttribute('data-video')){dv.currentTime=0;dv.play().catch(()=>{});}}); dv.addEventListener('error',()=>{});}
 go((parseInt(location.hash.slice(1))||1)-1);
 
 /* photo */
