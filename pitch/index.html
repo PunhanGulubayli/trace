@@ -302,6 +302,20 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 .close .me .ph{width:230px;height:230px;border:8px solid var(--lime)}
 .close .me b{font-size:56px}
 .close .me span{font-size:26px;display:block}
+.close .me{align-items:center;gap:44px;margin-top:56px}
+.close .me .ph{width:340px!important;height:340px!important;flex:none}
+.close .me .about{font-size:24px!important;color:var(--ink-2)!important;max-width:620px;margin-top:14px;line-height:1.35}
+.vs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:18px}
+.vs li{font-size:34px;line-height:1.2;display:flex;gap:18px;align-items:center}
+.vs li::before{content:"";flex:none;width:34px;height:34px;border-radius:50%}
+.vs.bad li{color:var(--muted)}
+.vs.bad li::before{background:var(--alarm) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/18px no-repeat}
+.vs.good li::before{background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/18px no-repeat}
+.rc{justify-content:flex-start!important;gap:34px!important;min-height:0!important;padding:56px 60px!important}
+.sres .res{margin-top:70px}
+.vs li{font-size:40px}
+.sres .rc:first-child{background:var(--paper);box-shadow:var(--shadow)}
+.svid .vid-frame{height:820px;margin-top:0}
 .close .logos{display:flex;gap:16px;margin-top:22px;align-items:center}
 .close .logos img{height:84px;width:auto;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:var(--shadow)}
 
@@ -402,35 +416,24 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 
 <!-- 4 DEMO VIDEO -->
 <section class="slide svid" data-video>
-  <div class="vid-head">
-    <div class="label" data-in>Canlı demo</div>
-    <h2 data-in style="--d:.1">Real app. <mark>Real data üzərində.</mark></h2>
-  </div>
-  <div class="vid-frame" data-in style="--d:.25">
+  <div class="vid-frame" data-in style="--d:.1">
     <video id="demoVid" src="assets/video/demo.webm" muted playsinline preload="auto"></video>
-    <div class="vid-ph" id="vidPh">Demo videosu: assets/video/demo.webm</div>
+    <div class="vid-ph" id="vidPh"></div>
   </div>
-  <ul class="vid-tags">
-    <li data-in style="--d:.4">Layihə 360</li><li data-in style="--d:.5">Sual → sübutlu cavab</li><li data-in style="--d:.6">Kağız → OCR → baza</li><li data-in style="--d:.7">Bazalar və məxfi sahələr</li>
-  </ul>
 </section>
 
 <!-- 5 RESULTS -->
 <section class="slide sres">
-  <div class="label" data-in>Nəticə</div>
-  <h2 data-in style="--d:.1;font-size:92px;margin-top:14px">Gizli problem, <mark>manatla.</mark></h2>
+  <div class="label" data-in>Fərq</div>
+  <h2 data-in style="--d:.1;font-size:92px;margin-top:14px">Əvvəl və <mark>TRACE ilə.</mark></h2>
   <div class="res">
-    <div class="rc ink" data-in style="--d:.3">
-      <span class="label">Zavod</span>
-      <b>20 965 ₼</b>
-      <p>3 xətt eyni anda dayandı. Səbəb: 18 gün gecikən filtr sifarişi.</p>
-      <div class="mini"><span>Satınalma</span><i>→</i><span>Texniki</span><i>→</i><span>Enerji</span><i>→</i><span>İstehsalat</span></div>
+    <div class="rc" data-in style="--d:.3" style="background:var(--paper)">
+      <span class="label">Əvvəl</span>
+      <ul class="vs bad"><li>7 departamentə zəng və e-poçt</li><li>Excel, PDF, kağız arxivdə axtarış</li><li>Hesabatı gözləmək</li><li>Səbəb çox vaxt tapılmır</li></ul>
     </div>
-    <div class="rc lime" data-in style="--d:.5">
-      <span class="label" style="color:rgba(12,12,13,.6)">Nazirlik</span>
-      <b>1,05 mln ₼</b>
-      <p>20 şirkətdən 3-ü təşviq öhdəliyini pozur. Heç bir şöbə bunu tək görmürdü.</p>
-      <div class="mini"><span>İnvestisiya</span><i>×</i><span>Vergi</span><i>×</i><span>Monitorinq (kağız)</span></div>
+    <div class="rc ink" data-in style="--d:.5">
+      <span class="label">TRACE ilə</span>
+      <ul class="vs good"><li>Bir sual</li><li>Bütün departamentlər paralel yoxlanır</li><li>Cavab bir saniyədən tez</li><li>Hər fakt mənbə sətri ilə</li></ul>
     </div>
   </div>
 </section>
@@ -472,9 +475,8 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 <section class="slide">
   <div class="close">
     <div>
-      <div class="label" data-in>TRACE</div>
-      <h2 data-in style="--d:.1;margin-top:20px">Sual məlumata gedir.<br><mark>Cavab sübutla qayıdır.</mark></h2>
-      <div class="me" data-in style="--d:.4"><div class="ph" id="photo"><img src="assets/me.jpg" alt="Pünhan Qulubəyli"></div><div><b>Pünhan Qulubəyli</b><span>Süni intellekt mühəndisi · MSTİM</span><div class="logos"><img src="assets/logo-mstim.jpg" alt="MSTİM"><img src="assets/logo-bano.png" alt="Bakı Ali Neft Məktəbi"></div></div></div>
+      <h2 data-in style="--d:.1">İzlədiyiniz üçün <mark>təşəkkürlər!</mark></h2>
+      <div class="me" data-in style="--d:.4"><div class="ph" id="photo"><img src="assets/me.jpg" alt="Pünhan Qulubəyli"></div><div><b>Pünhan Qulubəyli</b><span>Süni intellekt mühəndisi · MSTİM</span><span class="about">Bakı Ali Neft Məktəbi. Sənaye üçün AI agentləri və avtomatlaşdırma üzərində işləyirəm.</span><div class="logos"><img src="assets/logo-mstim.jpg" alt="MSTİM"><img src="assets/logo-bano.png" alt="Bakı Ali Neft Məktəbi"></div></div></div>
     </div>
     <div class="qr panel" data-pop style="--d:.5"><div id="qrbox"></div><p>Özünüz yoxlayın<br><span id="qrurl" style="color:var(--muted);font-size:15px"></span></p></div>
   </div>
@@ -516,7 +518,7 @@ addEventListener('keydown',e=>{
 });
 addEventListener('click',e=>{ if(e.clientX>innerWidth/2) next(); else prev(); });
 
-function onEnter(s){ document.querySelectorAll('video').forEach(v=>{v.pause();}); if(s.hasAttribute('data-video')){const v=document.getElementById('demoVid'); if(v&&v.readyState>0){v.currentTime=0;v.play().catch(()=>{});}} if(s.hasAttribute('data-scene')) playScene(); if(s.classList.contains('st')) treeIdle(); }
+function onEnter(s){ document.querySelectorAll('video').forEach(v=>{v.pause();}); if(s.hasAttribute('data-video')){const v=document.getElementById('demoVid'); if(v&&v.readyState>0){v.currentTime=0;v.playbackRate=1.2;v.play().catch(()=>{});}} if(s.hasAttribute('data-scene')) playScene(); if(s.classList.contains('st')) treeIdle(); }
 function onStep(s){ if(s.classList.contains('st')) qaLoop(); }
 
 /* ===== S2: 10-second scene ===== */
@@ -529,7 +531,7 @@ async function playScene(){
   await wait(400); if(!ok())return; say('Üç xətt eyni anda dayandı.','10:15 · Xəzər Polimer Zavodu');
   await wait(1300); if(!ok())return; sc.classList.add('z-think'); say('“Bu problemin səbəbi nə idi?”','daxili səs');
   await wait(1500); if(!ok())return; say('“Kimə zəng edim? Vüqara? Həsənə?”','daxili səs');
-  await wait(1300); if(!ok())return; vo.classList.remove('on'); sc.classList.add('z-ad');
+  await wait(3200); if(!ok())return; vo.classList.remove('on'); sc.classList.add('z-ad');
   await wait(1300); if(!ok())return; sc.classList.remove('z-ad','z-think'); sc.classList.add('z-phone');
   await wait(700); if(!ok())return;
   const q='Dünən niyə 3 xətt eyni anda dayandı?', el=document.getElementById('typeQ');
@@ -591,7 +593,7 @@ async function qaLoop(){
   }
 }
 
-const dv=document.getElementById('demoVid'); if(dv){dv.addEventListener('loadeddata',()=>{document.getElementById('vidPh').hidden=true; if(slides[cur].hasAttribute('data-video')){dv.currentTime=0;dv.play().catch(()=>{});}}); dv.addEventListener('error',()=>{});}
+const dv=document.getElementById('demoVid'); if(dv){dv.addEventListener('loadeddata',()=>{document.getElementById('vidPh').hidden=true; if(slides[cur].hasAttribute('data-video')){dv.currentTime=0;dv.playbackRate=1.2;dv.play().catch(()=>{});}}); dv.addEventListener('error',()=>{});}
 go((parseInt(location.hash.slice(1))||1)-1);
 
 /* photo */
