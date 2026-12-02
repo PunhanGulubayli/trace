@@ -359,6 +359,16 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 .models b{display:block;font-family:var(--f-display);font-size:32px;margin:6px 0 2px}
 .models p{margin:0;font-size:20px;color:var(--ink-2)}
 .models i{align-self:center;font-style:normal;font-size:40px;color:var(--muted)}
+.biz{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:46px}
+.bz{background:var(--paper);border-radius:30px;padding:36px 38px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;min-height:300px}
+.bz.ink{background:var(--ink);color:#FAF9F5}.bz.ink p{color:rgba(250,249,245,.72)}.bz.ink .k{color:var(--lime)}
+.bz.lime{background:var(--lime)}
+.bz .k{font-family:var(--f-mono);font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.bz b{font-family:var(--f-display);font-size:56px;letter-spacing:-.03em;line-height:1;margin-top:auto}
+.bz p{margin:0;font-size:24px;line-height:1.35;color:var(--ink-2)}
+.edge{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:34px}
+.edge .k{font-family:var(--f-display);font-size:30px;font-weight:800;margin-right:8px}
+.edge span:not(.k){font-size:21px;padding:11px 20px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--ink)}
 .close .logos{display:flex;gap:16px;margin-top:22px;align-items:center}
 .close .logos img{height:84px;width:auto;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:var(--shadow)}
 
@@ -532,6 +542,19 @@ məxfi: [maaş, qiymət]</pre><small>Kod yox — konfiqurasiya</small></div></di
     <span style="--i:0">Zavodlar</span><span style="--i:1">Nazirliklər</span><span style="--i:2">Banklar</span><span style="--i:3">Enerji</span><span style="--i:4">Logistika</span><span style="--i:5">Holdinqlər</span><span style="--i:6">Universitetlər</span><span style="--i:7">Xəstəxanalar</span>
   </div>
   <p class="any-foot">Departament varsa, agent də var.</p>
+</section>
+
+<!-- BUSINESS -->
+<section class="slide sbiz">
+  <div class="label" data-in>Biznes model</div>
+  <h2 data-in style="--d:.1;font-size:84px;margin-top:12px">Agent başına abunə. <mark>Pilotdan başlayır.</mark></h2>
+  <div class="biz">
+    <div class="bz" data-in style="--d:.25"><span class="k">1 · Pilot</span><b>6 həftə</b><p>1 layihə, 3 departament. Nəticəni görürsən, sonra ödəyirsən.</p></div>
+    <div class="bz ink" data-in style="--d:.4"><span class="k">2 · SaaS</span><b>Aylıq abunə</b><p>Hər departament agenti üçün. Şirkət böyüdükcə gəlir böyüyür.</p></div>
+    <div class="bz lime" data-in style="--d:.55"><span class="k">3 · Dövlət / Enterprise</span><b>On-prem lisenziya</b><p>Lokal model + quraşdırma + illik dəstək.</p></div>
+  </div>
+  <div class="edge" data-in style="--d:.75"><span class="k">Niyə biz?</span>
+    <span>Data yerindən çıxmır</span><span>Lokal model mümkün</span><span>Azərbaycan dili + kağız arxiv</span><span>Rəqəm mənbəli, uydurma yox</span><span>Yeni departament dəqiqələrlə</span></div>
 </section>
 
 <!-- 4 DEMO VIDEO -->
