@@ -626,7 +626,7 @@ async function playScene(){
   await wait(1300); if(!ok())return; sc.classList.add('z-think'); say('“Bu problemin səbəbi nə idi?”','daxili səs');
   await wait(1500); if(!ok())return; say('“Kimə zəng edim? Vüqara? Həsənə?”','daxili səs');
   await wait(3200); if(!ok())return; vo.classList.remove('on'); sc.classList.add('z-ad');
-  await wait(1300); if(!ok())return; sc.classList.remove('z-ad','z-think'); sc.classList.add('z-phone');
+  await wait(1800); if(!ok())return; sc.classList.remove('z-ad','z-think'); sc.classList.add('z-phone');
   await wait(700); if(!ok())return;
   const q='Dünən niyə 3 xətt eyni anda dayandı?', el=document.getElementById('typeQ');
   for(let i=1;i<=q.length;i++){ if(!ok())return; el.textContent=q.slice(0,i); await wait(32); }
