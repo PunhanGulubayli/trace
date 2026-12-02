@@ -1,0 +1,23 @@
+{
+  "department": "Maliyyə",
+  "agent": "Maliyyə agenti",
+  "database": "fin_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": ["payroll_total_azn"],
+  "tables": {
+    "unit_economics": {
+      "source": "unit_economics.xlsx",
+      "rows": [
+        {"_row": 3, "margin_azn_t": 980, "idle_labor_azn_h": 8.5, "payroll_total_azn": 412000}
+      ]
+    },
+    "project_budgets": {
+      "source": "capex_2026.xlsx",
+      "rows": [
+        {"_row": 4, "project": "x4", "budget_azn": 1850000, "spent_azn": 1120000, "planned_to_date_azn": 1060000},
+        {"_row": 5, "project": "k2", "budget_azn": 420000, "spent_azn": 52000, "planned_to_date_azn": 90000},
+        {"_row": 6, "project": "iso", "budget_azn": 38000, "spent_azn": 31000, "planned_to_date_azn": 33000}
+      ]
+    }
+  }
+}

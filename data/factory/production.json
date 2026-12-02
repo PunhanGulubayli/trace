@@ -1,0 +1,525 @@
+{
+  "department": "İstehsalat",
+  "agent": "İstehsalat agenti",
+  "database": "prod_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": [
+    "operator_ids"
+  ],
+  "tables": {
+    "lines": {
+      "source": "lines_master.xlsx",
+      "rows": [
+        {
+          "_row": 2,
+          "line": "L1",
+          "product": "PE boru Ø110",
+          "rate_t_h": 1.6,
+          "air_supply": "K-2",
+          "operators": 12,
+          "operator_ids": "OP-104, OP-118, ..."
+        },
+        {
+          "_row": 3,
+          "line": "L2",
+          "product": "PE boru Ø160",
+          "rate_t_h": 1.6,
+          "air_supply": "K-2",
+          "operators": 12,
+          "operator_ids": "OP-121, OP-130, ..."
+        },
+        {
+          "_row": 4,
+          "line": "L3",
+          "product": "PPR boru Ø32",
+          "rate_t_h": 1.6,
+          "air_supply": "K-2",
+          "operators": 12,
+          "operator_ids": "OP-140, OP-151, ..."
+        },
+        {
+          "_row": 5,
+          "line": "G1",
+          "product": "Qranulyasiya",
+          "rate_t_h": 0.8,
+          "air_supply": "K-1",
+          "operators": 6,
+          "operator_ids": "OP-160, ..."
+        }
+      ]
+    },
+    "line_alarms": {
+      "source": "line_alarms.csv",
+      "rows": [
+        {
+          "_row": 150,
+          "date": "2026-11-01",
+          "line": "L3",
+          "code": "TEMP-02",
+          "text": "Ekstruder zona 3 temperatur sapması",
+          "start": "10:14",
+          "end": "10:17",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 151,
+          "date": "2026-11-02",
+          "line": "L1",
+          "code": "COOL-05",
+          "text": "Soyutma suyu temperaturu yüksək",
+          "start": "16:27",
+          "end": "16:29",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 152,
+          "date": "2026-11-05",
+          "line": "L2",
+          "code": "TEMP-02",
+          "text": "Ekstruder zona 3 temperatur sapması",
+          "start": "18:41",
+          "end": "18:48",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 153,
+          "date": "2026-11-06",
+          "line": "G1",
+          "code": "JAM-01",
+          "text": "Qidalandırıcıda material tıxanması",
+          "start": "16:17",
+          "end": "16:21",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 154,
+          "date": "2026-11-07",
+          "line": "G1",
+          "code": "JAM-01",
+          "text": "Qidalandırıcıda material tıxanması",
+          "start": "12:17",
+          "end": "12:30",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 155,
+          "date": "2026-11-09",
+          "line": "L1",
+          "code": "TEMP-02",
+          "text": "Ekstruder zona 3 temperatur sapması",
+          "start": "13:06",
+          "end": "13:10",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 156,
+          "date": "2026-11-10",
+          "line": "L3",
+          "code": "CUT-02",
+          "text": "Kəsici bıçağın sürət sapması",
+          "start": "19:02",
+          "end": "19:35",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 157,
+          "date": "2026-11-11",
+          "line": "L1",
+          "code": "SENS-11",
+          "text": "Diametr sensoru kalibrləmə xəbərdarlığı",
+          "start": "15:18",
+          "end": "15:26",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 158,
+          "date": "2026-11-12",
+          "line": "L2",
+          "code": "VAC-04",
+          "text": "Vakuum çəninde təzyiq düşməsi",
+          "start": "18:04",
+          "end": "18:10",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 159,
+          "date": "2026-11-13",
+          "line": "L1",
+          "code": "VAC-04",
+          "text": "Vakuum çəninde təzyiq düşməsi",
+          "start": "20:14",
+          "end": "20:24",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 160,
+          "date": "2026-11-14",
+          "line": "L3",
+          "code": "SENS-11",
+          "text": "Diametr sensoru kalibrləmə xəbərdarlığı",
+          "start": "09:23",
+          "end": "09:27",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 161,
+          "date": "2026-11-17",
+          "line": "L1",
+          "code": "COOL-05",
+          "text": "Soyutma suyu temperaturu yüksək",
+          "start": "16:40",
+          "end": "16:43",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 162,
+          "date": "2026-11-18",
+          "line": "L2",
+          "code": "JAM-01",
+          "text": "Qidalandırıcıda material tıxanması",
+          "start": "14:24",
+          "end": "14:45",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 163,
+          "date": "2026-11-19",
+          "line": "L2",
+          "code": "COOL-05",
+          "text": "Soyutma suyu temperaturu yüksək",
+          "start": "17:20",
+          "end": "17:28",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 164,
+          "date": "2026-11-20",
+          "line": "L2",
+          "code": "TEMP-02",
+          "text": "Ekstruder zona 3 temperatur sapması",
+          "start": "20:02",
+          "end": "20:10",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 165,
+          "date": "2026-11-24",
+          "line": "L3",
+          "code": "COOL-05",
+          "text": "Soyutma suyu temperaturu yüksək",
+          "start": "10:41",
+          "end": "10:46",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 166,
+          "date": "2026-11-25",
+          "line": "G1",
+          "code": "COOL-05",
+          "text": "Soyutma suyu temperaturu yüksək",
+          "start": "09:16",
+          "end": "09:19",
+          "stop": false,
+          "_gen": true
+        },
+        {
+          "_row": 167,
+          "date": "2026-11-27",
+          "line": "G1",
+          "code": "VAC-04",
+          "text": "Vakuum çəninde təzyiq düşməsi",
+          "start": "16:25",
+          "end": "16:52",
+          "stop": true,
+          "_gen": true
+        },
+        {
+          "_row": 112,
+          "date": "2026-11-28",
+          "line": "L2",
+          "code": "TEMP-02",
+          "text": "Ekstruder zona 3 temperatur sapması",
+          "start": "14:02",
+          "end": "14:07",
+          "stop": false
+        },
+        {
+          "_row": 116,
+          "date": "2026-11-30",
+          "line": "L1",
+          "code": "JAM-01",
+          "text": "Qidalandırıcıda material tıxanması",
+          "start": "08:10",
+          "end": "08:25",
+          "stop": true
+        },
+        {
+          "_row": 118,
+          "date": "2026-12-01",
+          "line": "L1",
+          "code": "PNEU-VLV-07",
+          "text": "Pnevmatik klapan xətası — kəsici bıçaq bloku",
+          "start": "10:15",
+          "end": "13:35",
+          "stop": true
+        },
+        {
+          "_row": 119,
+          "date": "2026-12-01",
+          "line": "L2",
+          "code": "PNEU-VLV-07",
+          "text": "Pnevmatik klapan xətası — kəsici bıçaq bloku",
+          "start": "10:15",
+          "end": "13:35",
+          "stop": true
+        },
+        {
+          "_row": 120,
+          "date": "2026-12-01",
+          "line": "L3",
+          "code": "PNEU-VLV-03",
+          "text": "Pnevmatik klapan xətası — çəkici qurğu",
+          "start": "10:16",
+          "end": "13:35",
+          "stop": true
+        }
+      ]
+    },
+    "daily_output": {
+      "source": "production_daily.xlsx",
+      "rows": [
+        {
+          "_row": 201,
+          "date": "2026-11-01",
+          "plan_t": 115,
+          "actual_t": 108,
+          "_gen": true
+        },
+        {
+          "_row": 202,
+          "date": "2026-11-02",
+          "plan_t": 115,
+          "actual_t": 114,
+          "_gen": true
+        },
+        {
+          "_row": 203,
+          "date": "2026-11-03",
+          "plan_t": 115,
+          "actual_t": 113,
+          "_gen": true
+        },
+        {
+          "_row": 204,
+          "date": "2026-11-04",
+          "plan_t": 115,
+          "actual_t": 107,
+          "_gen": true
+        },
+        {
+          "_row": 205,
+          "date": "2026-11-05",
+          "plan_t": 115,
+          "actual_t": 106,
+          "_gen": true
+        },
+        {
+          "_row": 206,
+          "date": "2026-11-06",
+          "plan_t": 115,
+          "actual_t": 107,
+          "_gen": true
+        },
+        {
+          "_row": 207,
+          "date": "2026-11-07",
+          "plan_t": 115,
+          "actual_t": 108,
+          "_gen": true
+        },
+        {
+          "_row": 208,
+          "date": "2026-11-08",
+          "plan_t": 115,
+          "actual_t": 116,
+          "_gen": true
+        },
+        {
+          "_row": 209,
+          "date": "2026-11-09",
+          "plan_t": 115,
+          "actual_t": 108,
+          "_gen": true
+        },
+        {
+          "_row": 210,
+          "date": "2026-11-10",
+          "plan_t": 115,
+          "actual_t": 116,
+          "_gen": true
+        },
+        {
+          "_row": 211,
+          "date": "2026-11-11",
+          "plan_t": 115,
+          "actual_t": 112,
+          "_gen": true
+        },
+        {
+          "_row": 212,
+          "date": "2026-11-12",
+          "plan_t": 115,
+          "actual_t": 115,
+          "_gen": true
+        },
+        {
+          "_row": 213,
+          "date": "2026-11-13",
+          "plan_t": 115,
+          "actual_t": 107,
+          "_gen": true
+        },
+        {
+          "_row": 214,
+          "date": "2026-11-14",
+          "plan_t": 115,
+          "actual_t": 112,
+          "_gen": true
+        },
+        {
+          "_row": 215,
+          "date": "2026-11-15",
+          "plan_t": 115,
+          "actual_t": 112,
+          "_gen": true
+        },
+        {
+          "_row": 216,
+          "date": "2026-11-16",
+          "plan_t": 115,
+          "actual_t": 115,
+          "_gen": true
+        },
+        {
+          "_row": 217,
+          "date": "2026-11-17",
+          "plan_t": 115,
+          "actual_t": 113,
+          "_gen": true
+        },
+        {
+          "_row": 218,
+          "date": "2026-11-18",
+          "plan_t": 115,
+          "actual_t": 114,
+          "_gen": true
+        },
+        {
+          "_row": 219,
+          "date": "2026-11-19",
+          "plan_t": 115,
+          "actual_t": 110,
+          "_gen": true
+        },
+        {
+          "_row": 220,
+          "date": "2026-11-20",
+          "plan_t": 115,
+          "actual_t": 114,
+          "_gen": true
+        },
+        {
+          "_row": 221,
+          "date": "2026-11-21",
+          "plan_t": 115,
+          "actual_t": 106,
+          "_gen": true
+        },
+        {
+          "_row": 222,
+          "date": "2026-11-22",
+          "plan_t": 115,
+          "actual_t": 116,
+          "_gen": true
+        },
+        {
+          "_row": 223,
+          "date": "2026-11-23",
+          "plan_t": 115,
+          "actual_t": 107,
+          "_gen": true
+        },
+        {
+          "_row": 224,
+          "date": "2026-11-24",
+          "plan_t": 115,
+          "actual_t": 116,
+          "_gen": true
+        },
+        {
+          "_row": 225,
+          "date": "2026-11-25",
+          "plan_t": 115,
+          "actual_t": 114,
+          "_gen": true
+        },
+        {
+          "_row": 226,
+          "date": "2026-11-26",
+          "plan_t": 115,
+          "actual_t": 110,
+          "_gen": true
+        },
+        {
+          "_row": 227,
+          "date": "2026-11-27",
+          "plan_t": 115,
+          "actual_t": 116,
+          "_gen": true
+        },
+        {
+          "_row": 228,
+          "date": "2026-11-28",
+          "plan_t": 115,
+          "actual_t": 111,
+          "_gen": true
+        },
+        {
+          "_row": 229,
+          "date": "2026-11-29",
+          "plan_t": 115,
+          "actual_t": 107,
+          "_gen": true
+        },
+        {
+          "_row": 30,
+          "date": "2026-11-30",
+          "plan_t": 115,
+          "actual_t": 112
+        },
+        {
+          "_row": 31,
+          "date": "2026-12-01",
+          "plan_t": 115,
+          "actual_t": 99
+        }
+      ]
+    }
+  }
+}

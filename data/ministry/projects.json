@@ -1,0 +1,46 @@
+{
+  "organization": "DEMO Nazirlik",
+  "note": "SİNTETİK DATA — nazirliyin uydurma modeli. Real qurumun məlumatı deyil.",
+  "projects": [
+    {"id": "rip", "name": "Rəqəmsal İxrac Portalı", "aliases": ["portal", "ixrac", "rəqəmsal ixrac"], "owner": "Rəqəmsal həllər", "deadline": "2027-02-28", "pct": 58,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 62, "status": "run", "text": "Büdcə icrası 62%. Plandan bir qədər öndədir.", "next_date": "2026-12-15", "next": "Rüblük icra hesabatı", "why": ""},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 70, "status": "warn", "text": "Əsasnamə layihəsi (QL-2026-77) Ədliyyə rəyindədir.", "next_date": "2026-12-04", "next": "Rəy müddəti bitir", "why": "Rəydən sonra imzaya göndəriləcək", "missing": "Ədliyyənin ilkin rəyi kağız məktub kimi gəlib, sistemdə yoxdur",
+        "flow": [
+          {"t": "Əsasnamə layihəsi hazırlandı", "d": "2026-10-10", "s": "done"},
+          {"t": "Daxili razılaşdırma (3 departament)", "d": "2026-11-05", "s": "done"},
+          {"t": "Ədliyyəyə rəyə göndərildi", "d": "2026-11-26", "s": "done", "n": "Qərar layihəsi v3"},
+          {"t": "Ədliyyə rəyinin son müddəti", "d": "2026-12-04", "s": "now", "n": "İlkin rəy kağız məktubla gəlib: 3 düzəliş"},
+          {"t": "Düzəlişlərin edilməsi", "d": "2026-12-09", "s": "todo"},
+          {"t": "İmzaya təqdim", "d": "2026-12-15", "s": "todo"}
+        ]},
+       {"dept": "Texniki", "db": "digital_db", "pct": 45, "status": "warn", "text": "Ödəniş modulunun inteqrasiya testi 5/8 ssenaridə keçdi.", "next_date": "2026-12-03", "next": "Təkrar test", "why": "Uğursuz olsa, buraxılış 2 həftə gecikir",
+        "flow": [
+          {"t": "Texniki tapşırıq təsdiqləndi", "d": "2026-07-01", "s": "done"},
+          {"t": "Gömrük inteqrasiyası testi: 6/6", "d": "2026-11-28", "s": "done"},
+          {"t": "Ödəniş modulu testi: 5/8", "d": "2026-12-01", "s": "done", "n": "3 ssenari uğursuz"},
+          {"t": "Təkrar inteqrasiya testi", "d": "2026-12-03", "s": "now", "n": "Podratçı düzəlişləri təqdim edib"},
+          {"t": "Pilot buraxılış", "d": "2027-01-20", "s": "todo"},
+          {"t": "Rəsmi istifadəyə verilmə", "d": "2027-02-28", "s": "todo"}
+        ]},
+       {"dept": "Satınalma", "db": "fin_db", "pct": 90, "status": "run", "text": "Hostinq tenderi yekunlaşıb.", "next_date": "2026-12-08", "next": "Müqavilə imzası", "why": ""}
+     ],
+     "docs": [["xlsx", "İnteqrasiya test hesabatı", "Rəqəmsal həllər · 01.12"], ["pdf", "Qərar layihəsi v3", "Hüquq · 26.11"], ["xlsx", "Büdcə icrası — noyabr", "Maliyyə · 30.11"]]},
+    {"id": "mon", "name": "Təşviq sənədləri monitorinqi 2026", "aliases": ["təşviq", "monitorinq", "öhdəlik"], "owner": "İnvestisiya siyasəti", "deadline": "2026-12-31", "pct": 72,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 67, "status": "run", "text": "Monitorinq səfərləri üçün xərc planı icra olunur.", "next_date": "2026-12-30", "next": "İllik hesabat", "why": ""},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 60, "status": "warn", "text": "2 şirkət üzrə öhdəlik pozuntusu üçün hüquqi rəy hazırlanır.", "next_date": "2026-12-07", "next": "Rəy təqdimatı", "why": "TRACE 3-cü şirkəti də aşkar edib"},
+       {"dept": "Texniki", "db": "monitor_db", "pct": 85, "status": "run", "text": "20 şirkətdən 19-da yerində baxış aparılıb.", "next_date": "2026-12-11", "next": "Mingəçevir Kabel baxışı", "why": ""},
+       {"dept": "Vergi məlumatı", "db": "tax_db", "pct": 100, "status": "done", "text": "Güzəşt istifadəsi 3-cü rüb üzrə yenilənib.", "next_date": null, "next": "Tamamlandı", "why": ""}
+     ],
+     "docs": [["pdf", "Monitorinq aktı MA-2026-114", "Monitorinq · 19.11 (skan)"], ["xlsx", "Təşviq reyestri", "İnvestisiya · 01.12"]]},
+    {"id": "kob", "name": "KOB kredit zəmanəti proqramı", "aliases": ["kob", "kredit", "zəmanət"], "owner": "Maliyyə", "deadline": "2027-06-30", "pct": 24,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 18, "status": "warn", "text": "Zəmanət fondunun 1-ci hissəsi köçürülüb, icra plandan geri qalır.", "next_date": "2026-12-11", "next": "Banklarla görüş", "why": "Banklardan müraciət axını zəifdir"},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 80, "status": "run", "text": "4 bankla saziş imzalanıb, 2 bankla razılaşdırılır.", "next_date": "2026-12-08", "next": "Saziş imzası", "why": ""},
+       {"dept": "Texniki", "db": "digital_db", "pct": 30, "status": "run", "text": "Onlayn müraciət modulu hazırlanır.", "next_date": "2026-12-22", "next": "Pilot", "why": ""},
+       {"dept": "Satınalma", "db": "fin_db", "pct": 100, "status": "done", "text": "Tələb olunmur.", "next_date": null, "next": "Tamamlandı", "why": ""}
+     ],
+     "docs": [["pdf", "Proqram konsepsiyası", "Maliyyə · 01.10"]]}
+  ]
+}

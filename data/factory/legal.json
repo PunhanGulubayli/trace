@@ -1,0 +1,22 @@
+{
+  "department": "Hüquq",
+  "agent": "Hüquq agenti",
+  "database": "legal_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": ["lawyer_fee_azn"],
+  "tables": {
+    "cases": {
+      "source": "legal_register.xlsx",
+      "rows": [
+        {"_row": 7, "case": "2-1/447/2026", "project": "x4", "subject": "Torpaq icarəsi mübahisəsi (Qonşu Logistika MMC)", "next_hearing": "2026-12-04", "document": "yoxdur — bildiriş kağız formadadır", "lawyer_fee_azn": 6500}
+      ]
+    },
+    "contracts": {
+      "source": "contracts.xlsx",
+      "rows": [
+        {"_row": 21, "contract": "C-2026-118", "project": "k2", "party": "Podratçı-K", "signed": "2026-11-10", "status": "imzalanıb"},
+        {"_row": 24, "contract": "C-2026-121", "project": "iso", "party": "Sertifikat orqanı", "signed": "2026-11-18", "status": "imzalanıb"}
+      ]
+    }
+  }
+}

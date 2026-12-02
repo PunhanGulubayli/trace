@@ -1,0 +1,437 @@
+{
+  "department": "Texniki xidmət",
+  "agent": "Texniki xidmət agenti",
+  "database": "maint_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": [
+    "technician"
+  ],
+  "tables": {
+    "pm_schedule": {
+      "source": "maintenance_plan.xlsx",
+      "rows": [
+        {
+          "_row": 55,
+          "pm": "PM-K2-11",
+          "asset": "K-2",
+          "task": "Qurutucu filtrinin dəyişdirilməsi",
+          "due": "2026-11-21",
+          "status": "gecikir",
+          "reason": "DF-200 filtr dəsti anbarda yoxdur",
+          "part": "DF-200"
+        },
+        {
+          "_row": 61,
+          "pm": "PM-K1-12",
+          "asset": "K-1",
+          "task": "Qurutucu filtrinin dəyişdirilməsi",
+          "due": "2026-12-12",
+          "status": "planlaşdırılıb",
+          "reason": "",
+          "part": "DF-200"
+        },
+        {
+          "_row": 64,
+          "pm": "PM-L1-20",
+          "asset": "L1",
+          "task": "Ekstruder vintinin yoxlanması",
+          "due": "2026-12-20",
+          "status": "planlaşdırılıb",
+          "reason": "",
+          "part": ""
+        },
+        {
+          "_row": 30,
+          "pm": "PM-L2-09",
+          "asset": "L2",
+          "task": "Ekstruder qızdırıcılarının yoxlanması",
+          "due": "2026-11-05",
+          "status": "tamamlandı",
+          "reason": "",
+          "part": "",
+          "_gen": true
+        },
+        {
+          "_row": 31,
+          "pm": "PM-L3-10",
+          "asset": "L3",
+          "task": "Çəkici qurğunun kəmərinin dəyişdirilməsi",
+          "due": "2026-11-12",
+          "status": "tamamlandı",
+          "reason": "",
+          "part": "BELT-3",
+          "_gen": true
+        },
+        {
+          "_row": 32,
+          "pm": "PM-G1-04",
+          "asset": "G1",
+          "task": "Qranulyator bıçaqlarının itilənməsi",
+          "due": "2026-11-18",
+          "status": "tamamlandı",
+          "reason": "",
+          "part": "",
+          "_gen": true
+        },
+        {
+          "_row": 33,
+          "pm": "PM-L1-15",
+          "asset": "L1",
+          "task": "Vakuum nasosunun yağ dəyişimi",
+          "due": "2026-11-25",
+          "status": "tamamlandı",
+          "reason": "",
+          "part": "OIL-V2",
+          "_gen": true
+        },
+        {
+          "_row": 34,
+          "pm": "PM-CH-02",
+          "asset": "Soyuducu",
+          "task": "Soyuducu qüllənin təmizlənməsi",
+          "due": "2026-12-09",
+          "status": "planlaşdırılıb",
+          "reason": "",
+          "part": "",
+          "_gen": true
+        },
+        {
+          "_row": 35,
+          "pm": "PM-L2-21",
+          "asset": "L2",
+          "task": "Diametr sensorunun kalibrlənməsi",
+          "due": "2026-12-14",
+          "status": "planlaşdırılıb",
+          "reason": "",
+          "part": "",
+          "_gen": true
+        }
+      ]
+    },
+    "work_orders": {
+      "source": "work_orders.xlsx",
+      "rows": [
+        {
+          "_row": 140,
+          "wo": "WO-3240",
+          "date": "2026-11-02",
+          "asset": "L2",
+          "text": "Zona 3 termocütü dəyişdirildi",
+          "parts_azn": 180,
+          "labor_azn": 90,
+          "technician": "T-01",
+          "_gen": true
+        },
+        {
+          "_row": 141,
+          "wo": "WO-3241",
+          "date": "2026-11-04",
+          "asset": "L3",
+          "text": "Kəsici bıçaq bloku tənzimləndi",
+          "parts_azn": 0,
+          "labor_azn": 120,
+          "technician": "T-02",
+          "_gen": true
+        },
+        {
+          "_row": 142,
+          "wo": "WO-3242",
+          "date": "2026-11-06",
+          "asset": "G1",
+          "text": "Qranulyator bıçaqları itiləndi",
+          "parts_azn": 0,
+          "labor_azn": 150,
+          "technician": "T-03",
+          "_gen": true
+        },
+        {
+          "_row": 143,
+          "wo": "WO-3243",
+          "date": "2026-11-08",
+          "asset": "L1",
+          "text": "Vakuum çəninin contası dəyişdirildi",
+          "parts_azn": 95,
+          "labor_azn": 110,
+          "technician": "T-04",
+          "_gen": true
+        },
+        {
+          "_row": 144,
+          "wo": "WO-3244",
+          "date": "2026-11-10",
+          "asset": "K-1",
+          "text": "Kompressor yağ filtri dəyişdirildi",
+          "parts_azn": 220,
+          "labor_azn": 80,
+          "technician": "T-05",
+          "_gen": true
+        },
+        {
+          "_row": 145,
+          "wo": "WO-3245",
+          "date": "2026-11-12",
+          "asset": "L2",
+          "text": "Diametr sensoru təmizləndi",
+          "parts_azn": 0,
+          "labor_azn": 60,
+          "technician": "T-06",
+          "_gen": true
+        },
+        {
+          "_row": 146,
+          "wo": "WO-3246",
+          "date": "2026-11-14",
+          "asset": "L3",
+          "text": "Soyutma vannasında nasos yoxlanıldı",
+          "parts_azn": 0,
+          "labor_azn": 90,
+          "technician": "T-07",
+          "_gen": true
+        },
+        {
+          "_row": 147,
+          "wo": "WO-3247",
+          "date": "2026-11-16",
+          "asset": "K-2",
+          "text": "Kondensat drenaj klapanı təmizləndi",
+          "parts_azn": 0,
+          "labor_azn": 70,
+          "technician": "T-08",
+          "_gen": true
+        },
+        {
+          "_row": 148,
+          "wo": "WO-3248",
+          "date": "2026-11-18",
+          "asset": "L1",
+          "text": "Qidalandırıcı şnek yoxlanıldı",
+          "parts_azn": 0,
+          "labor_azn": 100,
+          "technician": "T-01",
+          "_gen": true
+        },
+        {
+          "_row": 149,
+          "wo": "WO-3249",
+          "date": "2026-11-20",
+          "asset": "G1",
+          "text": "Elektrik mühərriki rulmanı dəyişdirildi",
+          "parts_azn": 340,
+          "labor_azn": 160,
+          "technician": "T-02",
+          "_gen": true
+        },
+        {
+          "_row": 150,
+          "wo": "WO-3250",
+          "date": "2026-11-22",
+          "asset": "L2",
+          "text": "Çəkici kəmər gərginliyi tənzimləndi",
+          "parts_azn": 0,
+          "labor_azn": 60,
+          "technician": "T-03",
+          "_gen": true
+        },
+        {
+          "_row": 151,
+          "wo": "WO-3251",
+          "date": "2026-11-24",
+          "asset": "L3",
+          "text": "Qızdırıcı zona 2 dəyişdirildi",
+          "parts_azn": 410,
+          "labor_azn": 140,
+          "technician": "T-04",
+          "_gen": true
+        },
+        {
+          "_row": 59,
+          "wo": "WO-3290",
+          "date": "2026-11-30",
+          "asset": "L1",
+          "text": "Qidalandırıcı təmizləndi",
+          "parts_azn": 0,
+          "labor_azn": 120,
+          "technician": "T-07"
+        },
+        {
+          "_row": 60,
+          "wo": "WO-3307",
+          "date": "2026-12-01",
+          "asset": "K-2",
+          "text": "Qurutucuya müvəqqəti filtr quraşdırıldı, sistem qurudulub",
+          "start": "10:30",
+          "end": "13:20",
+          "parts_azn": 1350,
+          "labor_azn": 500,
+          "technician": "T-03"
+        }
+      ]
+    },
+    "shift_notes": {
+      "source": "shift_logbook.docx",
+      "rows": [
+        {
+          "_row": 300,
+          "date": "2026-11-03",
+          "shift": "A",
+          "asset": "L2",
+          "note": "Zona 3-də temperatur bir neçə dəfə yuxarı qalxdı, termocüt yoxlanmalıdır."
+        },
+        {
+          "_row": 301,
+          "date": "2026-11-06",
+          "shift": "B",
+          "asset": "K-2",
+          "note": "Kompressor K-2 qurutucusunda filtr diferensial təzyiqi artır, filtr dəyişiminə yaxındır."
+        },
+        {
+          "_row": 302,
+          "date": "2026-11-08",
+          "shift": "A",
+          "asset": "L1",
+          "note": "Qidalandırıcıda xammal qranulları yapışır, nəmlik yoxlanılsın."
+        },
+        {
+          "_row": 303,
+          "date": "2026-11-10",
+          "shift": "C",
+          "asset": "G1",
+          "note": "Qranulyator normal işləyir, bıçaqların itilənməsi planlaşdırıldı."
+        },
+        {
+          "_row": 304,
+          "date": "2026-11-12",
+          "shift": "B",
+          "asset": "L3",
+          "note": "Çəkici qurğunun kəməri dəyişdirildi, sürət sabitdir."
+        },
+        {
+          "_row": 305,
+          "date": "2026-11-14",
+          "shift": "A",
+          "asset": "K-2",
+          "note": "DF-200 filtr dəsti hələ gəlməyib, K-2 qurutucusu köhnə filtrlə işləyir. Satınalmaya xəbər verildi."
+        },
+        {
+          "_row": 306,
+          "date": "2026-11-15",
+          "shift": "C",
+          "asset": "L2",
+          "note": "Diametr sensoru kalibrləmə xəbərdarlığı verdi, ölçülər tolerans daxilindədir."
+        },
+        {
+          "_row": 307,
+          "date": "2026-11-17",
+          "shift": "B",
+          "asset": "K-1",
+          "note": "K-1 kompressorunda yağ filtri dəyişdirildi, iş normaldır."
+        },
+        {
+          "_row": 308,
+          "date": "2026-11-19",
+          "shift": "A",
+          "asset": "L1",
+          "note": "Vakuum çənində təzyiq qısa müddət düşdü, conta dəyişdirildi."
+        },
+        {
+          "_row": 309,
+          "date": "2026-11-21",
+          "shift": "B",
+          "asset": "K-2",
+          "note": "PM-K2-11 planlı filtr dəyişimi ehtiyat hissə olmadığı üçün təxirə salındı."
+        },
+        {
+          "_row": 310,
+          "date": "2026-11-22",
+          "shift": "C",
+          "asset": "L3",
+          "note": "Soyutma suyu temperaturu günorta yüksəldi, soyuducu qüllənin təmizlənməsi tövsiyə olunur."
+        },
+        {
+          "_row": 311,
+          "date": "2026-11-24",
+          "shift": "A",
+          "asset": "L2",
+          "note": "Pnevmatik klapanlarda kiçik kondensat damcıları görüldü, drenaj açıldı."
+        },
+        {
+          "_row": 312,
+          "date": "2026-11-25",
+          "shift": "B",
+          "asset": "L1",
+          "note": "Vakuum nasosunun yağı dəyişdirildi."
+        },
+        {
+          "_row": 313,
+          "date": "2026-11-26",
+          "shift": "C",
+          "asset": "K-2",
+          "note": "Hava xəttində nəmlik hiss olunur, qurutucu filtr vaxtı keçib."
+        },
+        {
+          "_row": 314,
+          "date": "2026-11-27",
+          "shift": "A",
+          "asset": "L3",
+          "note": "Kəsici bıçaq bloku tənzimləndi, boru uclarında çapaq azaldı."
+        },
+        {
+          "_row": 315,
+          "date": "2026-11-28",
+          "shift": "B",
+          "asset": "K-2",
+          "note": "Kompressor yükləmə analizi aparıldı: K-2 yükün 78%-ini daşıyır, ehtiyat imkanı azdır."
+        },
+        {
+          "_row": 316,
+          "date": "2026-11-29",
+          "shift": "C",
+          "asset": "G1",
+          "note": "Elektrik mühərriki rulmanında səs var, növbəti həftə dəyişdiriləcək."
+        },
+        {
+          "_row": 317,
+          "date": "2026-11-30",
+          "shift": "A",
+          "asset": "L1",
+          "note": "Qidalandırıcıda material tıxanması, 15 dəqiqəlik dayanma. Təmizləndi."
+        },
+        {
+          "_row": 318,
+          "date": "2026-12-01",
+          "shift": "A",
+          "asset": "L1-L3",
+          "note": "10:15-də bütün üç xətdə pnevmatik klapan xətası. Kəsici bloklar işləmir. Texniki xidmət çağırıldı."
+        },
+        {
+          "_row": 319,
+          "date": "2026-12-01",
+          "shift": "A",
+          "asset": "K-2",
+          "note": "K-2 qurutucusu nəmliyi saxlamır, hava xəttində su var. Müvəqqəti filtr quraşdırıldı, xətlər 13:35-də işə düşdü."
+        },
+        {
+          "_row": 320,
+          "date": "2026-12-01",
+          "shift": "B",
+          "asset": "L1-L3",
+          "note": "Yenidən işə salınmadan sonra ilk partiyalarda ölçü sapması, 2,1 t brak ayrıldı."
+        },
+        {
+          "_row": 321,
+          "date": "2026-12-02",
+          "shift": "A",
+          "asset": "K-2",
+          "note": "Şeh nöqtəsi normaya qayıdıb. Daimi DF-200 filtri gələnə qədər hər növbədə yoxlanılsın."
+        },
+        {
+          "_row": 322,
+          "date": "2026-12-02",
+          "shift": "A",
+          "asset": "K-1",
+          "note": "K-1 qurutucusunun filtri 12.12-də dəyişdirilməlidir, DF-200 anbarda yoxdur."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "organization": "Xəzər Polimer Zavodu",
+  "note": "SİNTETİK DATA — uydurma müəssisə. Layihə kartları departament bazalarından yığılır.",
+  "projects": [
+    {"id": "x4", "name": "Xətt-4 genişləndirmə", "aliases": ["xətt-4", "xətt 4", "genişləndirmə", "x4"], "owner": "Baş mühəndis", "deadline": "2027-01-20", "pct": 64,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 80, "status": "run", "text": "Bank kreditinin 2-ci tranşı təsdiqləndi.", "next_date": "2026-12-05", "next": "Tranş köçürməsi", "why": "Bank təsdiq məktubu fin_db-də"},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 55, "status": "warn", "text": "Torpaq icarəsi üzrə qonşu müəssisə ilə mübahisə davam edir.", "next_date": "2026-12-04", "next": "Məhkəmə iclası", "why": "Tikinti icazəsi qərardan sonra veriləcək", "missing": "Məhkəmə bildirişi yalnız kağız formadadır, sistemdə yoxdur",
+        "flow": [
+          {"t": "Torpaq icarəsi müqaviləsi yoxlanıldı", "d": "2026-09-12", "s": "done"},
+          {"t": "Qonşu Logistika MMC iddia qaldırdı", "d": "2026-10-03", "s": "done", "n": "İş № 2-1/447/2026"},
+          {"t": "Hüquqi rəy hazırlandı", "d": "2026-11-21", "s": "done"},
+          {"t": "Məhkəmə iclası", "d": "2026-12-04", "s": "now", "n": "Saat 11:00, zal 3. Bildiriş kağız formadadır"},
+          {"t": "Məhkəmə qərarı", "d": "2026-12-18", "s": "todo", "n": "Gözlənilən tarix"},
+          {"t": "Tikinti icazəsi üçün müraciət", "d": "2026-12-22", "s": "todo"}
+        ]},
+       {"dept": "Texniki", "db": "maint_db", "pct": 60, "status": "run", "text": "Ekstruziya avadanlığı sahəyə çatdırıldı.", "next_date": "2026-12-03", "next": "Quraşdırma podratçısı gəlir", "why": "Podratçı qrafiki təsdiqlənib",
+        "flow": [
+          {"t": "Texniki layihə təsdiqləndi", "d": "2026-08-20", "s": "done"},
+          {"t": "Bünövrə işləri tamamlandı", "d": "2026-10-28", "s": "done"},
+          {"t": "Ekstruziya avadanlığı sahəyə çatdırıldı", "d": "2026-11-27", "s": "done"},
+          {"t": "Quraşdırma podratçısı gəlir", "d": "2026-12-03", "s": "now", "n": "Brigada 6 nəfər, iş 10 gün"},
+          {"t": "Elektrik panelinin qoşulması", "d": "2026-12-15", "s": "todo", "n": "PO-780 gecikməsindən asılıdır"},
+          {"t": "Sınaq istehsalı", "d": "2027-01-10", "s": "todo"},
+          {"t": "İstismara verilmə", "d": "2027-01-20", "s": "todo"}
+        ]},
+       {"dept": "Satınalma", "db": "supply_db", "pct": 70, "status": "warn", "text": "Elektrik paneli (PO-780) 6 gün gecikir.", "next_date": "2026-12-06", "next": "Tədarükçü cavabı", "why": "Gecikmə quraşdırmanı 1 həftə sürüşdürə bilər"}
+     ],
+     "docs": [["pdf", "Həftəlik texniki hesabat #14", "Texniki · 02.12"], ["xlsx", "Büdcə icrası — noyabr", "Maliyyə · 30.11"], ["pdf", "Hüquqi rəy: torpaq icarəsi", "Hüquq · 21.11"]]},
+    {"id": "k2", "name": "Kompressor stansiyası modernləşdirmə", "aliases": ["kompressor", "k2", "stansiya", "modernləşdirmə"], "owner": "Enerji rəhbəri", "deadline": "2027-03-30", "pct": 31,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 40, "status": "run", "text": "Layihə 2027 büdcə planına salınıb.", "next_date": "2026-12-16", "next": "Büdcə komitəsi", "why": "Prioritet artırıla bilər"},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 100, "status": "done", "text": "Podratçı müqaviləsi C-2026-118 imzalanıb.", "next_date": null, "next": "Tamamlandı", "why": ""},
+       {"dept": "Texniki", "db": "maint_db", "pct": 20, "status": "alarm", "text": "K-2 qurutucusu 01.12-də nasaz oldu və 3 xətti dayandırdı.", "next_date": "2026-12-02", "next": "Müvəqqəti təmir edilib", "why": "Layihənin prioritetə qaldırılması tövsiyə olunur",
+        "flow": [
+          {"t": "Kompressor yükləmə analizi", "d": "2026-11-28", "s": "done"},
+          {"t": "K-2 qurutucusu nasaz oldu, 3 xətt dayandı", "d": "2026-12-01", "s": "done", "n": "WO-3307, müvəqqəti filtr"},
+          {"t": "Müvəqqəti təmirdən sonra nəzarət", "d": "2026-12-02", "s": "now", "n": "Şeh nöqtəsi normaya qayıdıb (+2,9 °C)"},
+          {"t": "DF-200 filtrinin quraşdırılması", "d": "2026-12-05", "s": "todo", "n": "PO-771 gəlsə"},
+          {"t": "Yeni qurutucunun layihələndirilməsi", "d": "2027-01-15", "s": "todo"}
+        ]},
+       {"dept": "Satınalma", "db": "supply_db", "pct": 25, "status": "warn", "text": "DF-200 filtr dəsti (PO-771) 18 gündür gecikir.", "next_date": "2026-12-03", "next": "Tədarükçü ilə zəng", "why": "K-1 üçün də eyni dəst lazımdır"}
+     ],
+     "docs": [["xlsx", "Kompressor yükləmə analizi", "Enerji · 28.11"], ["pdf", "Podratçı müqaviləsi", "Hüquq · 10.11"]]},
+    {"id": "iso", "name": "ISO 50001 enerji sertifikatı", "aliases": ["iso", "50001", "sertifikat"], "owner": "Keyfiyyət rəhbəri", "deadline": "2026-12-15", "pct": 86,
+     "lanes": [
+       {"dept": "Maliyyə", "db": "fin_db", "pct": 100, "status": "done", "text": "Audit haqqı ödənilib.", "next_date": null, "next": "Tamamlandı", "why": ""},
+       {"dept": "Hüquq", "db": "legal_db", "pct": 90, "status": "run", "text": "Sertifikat orqanı ilə müqavilə imzalanıb.", "next_date": "2026-12-07", "next": "Əlavə protokol", "why": ""},
+       {"dept": "Texniki", "db": "energy_db", "pct": 78, "status": "run", "text": "Enerji ölçmə planı hazırdır.", "next_date": "2026-12-09", "next": "Xarici audit", "why": "Audit üçün K-2 məlumatı lazım olacaq"},
+       {"dept": "Satınalma", "db": "supply_db", "pct": 100, "status": "done", "text": "Sayğaclar (PO-785) çatdırılıb.", "next_date": null, "next": "Tamamlandı", "why": ""}
+     ],
+     "docs": [["pdf", "Enerji siyasəti v2", "Keyfiyyət · 25.11"], ["xlsx", "Sayğac reyestri", "Enerji · 19.11"]]}
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "department": "Vergi xidməti",
+  "agent": "Vergi agenti",
+  "database": "tax_db",
+  "note": "SİNTETİK DATA — bütün şirkətlər və rəqəmlər uydurmadır",
+  "confidential": [
+    "tin",
+    "revenue_azn"
+  ],
+  "tables": {
+    "exemptions_used": {
+      "source": "exemptions_used.csv",
+      "rows": [
+        {
+          "_row": 101,
+          "company_id": "C1",
+          "tin": "***",
+          "exemption_used_azn": 612000,
+          "employees_q3_2026": 12,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 102,
+          "company_id": "C2",
+          "tin": "***",
+          "exemption_used_azn": 148000,
+          "employees_q3_2026": 31,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 103,
+          "company_id": "C3",
+          "tin": "***",
+          "exemption_used_azn": 290000,
+          "employees_q3_2026": 34,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 104,
+          "company_id": "C4",
+          "tin": "***",
+          "exemption_used_azn": 71000,
+          "employees_q3_2026": 27,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 105,
+          "company_id": "C5",
+          "tin": "***",
+          "exemption_used_azn": 96000,
+          "employees_q3_2026": 36,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 106,
+          "company_id": "C6",
+          "tin": "***",
+          "exemption_used_azn": 120000,
+          "employees_q3_2026": 47,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 107,
+          "company_id": "C7",
+          "tin": "***",
+          "exemption_used_azn": 255000,
+          "employees_q3_2026": 66,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 108,
+          "company_id": "C8",
+          "tin": "***",
+          "exemption_used_azn": 210000,
+          "employees_q3_2026": 52,
+          "revenue_azn": "***"
+        },
+        {
+          "_row": 109,
+          "company_id": "C9",
+          "tin": "***",
+          "exemption_used_azn": 95000,
+          "employees_q3_2026": 36,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 110,
+          "company_id": "C10",
+          "tin": "***",
+          "exemption_used_azn": 184000,
+          "employees_q3_2026": 42,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 111,
+          "company_id": "C11",
+          "tin": "***",
+          "exemption_used_azn": 97000,
+          "employees_q3_2026": 28,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 112,
+          "company_id": "C12",
+          "tin": "***",
+          "exemption_used_azn": 117000,
+          "employees_q3_2026": 36,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 113,
+          "company_id": "C13",
+          "tin": "***",
+          "exemption_used_azn": 216000,
+          "employees_q3_2026": 60,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 114,
+          "company_id": "C14",
+          "tin": "***",
+          "exemption_used_azn": 106000,
+          "employees_q3_2026": 41,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 115,
+          "company_id": "C15",
+          "tin": "***",
+          "exemption_used_azn": 202000,
+          "employees_q3_2026": 74,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 116,
+          "company_id": "C16",
+          "tin": "***",
+          "exemption_used_azn": 50000,
+          "employees_q3_2026": 26,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 117,
+          "company_id": "C17",
+          "tin": "***",
+          "exemption_used_azn": 275000,
+          "employees_q3_2026": 26,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 118,
+          "company_id": "C18",
+          "tin": "***",
+          "exemption_used_azn": 128000,
+          "employees_q3_2026": 52,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 119,
+          "company_id": "C19",
+          "tin": "***",
+          "exemption_used_azn": 96000,
+          "employees_q3_2026": 33,
+          "revenue_azn": "***",
+          "_gen": true
+        },
+        {
+          "_row": 120,
+          "company_id": "C20",
+          "tin": "***",
+          "exemption_used_azn": 33000,
+          "employees_q3_2026": 13,
+          "revenue_azn": "***",
+          "_gen": true
+        }
+      ]
+    },
+    "invoices_out": {
+      "source": "e_invoices.csv",
+      "rows": [
+        {
+          "_row": 918,
+          "invoice": "2026-0918",
+          "company_id": "C3",
+          "date": "2026-09-18",
+          "item": "Hidravlik pres HP-800",
+          "imported_with_exemption": true,
+          "import_date": "2024-06-10",
+          "buyer": "Başqa şirkət (uydurma)"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "department": "İnvestisiya siyasəti",
+  "agent": "İnvestisiya agenti",
+  "database": "invest_db",
+  "note": "SİNTETİK DATA — bütün şirkətlər uydurmadır, rəsmi reyestr deyil",
+  "confidential": [
+    "contact_person"
+  ],
+  "tables": {
+    "incentive_registry": {
+      "source": "incentive_registry.xlsx",
+      "rows": [
+        {
+          "_row": 14,
+          "company_id": "C1",
+          "company": "Abşeron Tekstil MMC",
+          "certificate": "TS-2024-014",
+          "invest_commit_azn": 4000000,
+          "jobs_commit": 85,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 22,
+          "company_id": "C2",
+          "company": "Gəncə Aqro Emal MMC",
+          "certificate": "TS-2024-022",
+          "invest_commit_azn": 1800000,
+          "jobs_commit": 40,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 31,
+          "company_id": "C3",
+          "company": "Sumqayıt Metal Konstruksiya",
+          "certificate": "TS-2024-031",
+          "invest_commit_azn": 2200000,
+          "jobs_commit": 30,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 35,
+          "company_id": "C4",
+          "company": "Lənkəran Çay Fabriki",
+          "certificate": "TS-2024-035",
+          "invest_commit_azn": 900000,
+          "jobs_commit": 25,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 38,
+          "company_id": "C5",
+          "company": "Şəki İpək MMC",
+          "certificate": "TS-2024-038",
+          "invest_commit_azn": 1200000,
+          "jobs_commit": 35,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 41,
+          "company_id": "C6",
+          "company": "Quba Meyvə Emalı",
+          "certificate": "TS-2024-041",
+          "invest_commit_azn": 1500000,
+          "jobs_commit": 45,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 44,
+          "company_id": "C7",
+          "company": "Bakı Plast MMC",
+          "certificate": "TS-2024-044",
+          "invest_commit_azn": 3100000,
+          "jobs_commit": 60,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 47,
+          "company_id": "C8",
+          "company": "Mingəçevir Kabel MMC",
+          "certificate": "TS-2024-047",
+          "invest_commit_azn": 2600000,
+          "jobs_commit": 50,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—"
+        },
+        {
+          "_row": 50,
+          "company_id": "C9",
+          "company": "Naxçıvan Mərmər MMC",
+          "certificate": "TS-2024-050",
+          "invest_commit_azn": 1100000,
+          "jobs_commit": 30,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 51,
+          "company_id": "C10",
+          "company": "Şamaxı Şərab Zavodu",
+          "certificate": "TS-2024-051",
+          "invest_commit_azn": 1700000,
+          "jobs_commit": 42,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 52,
+          "company_id": "C11",
+          "company": "Qəbələ Turizm Servis",
+          "certificate": "TS-2024-052",
+          "invest_commit_azn": 950000,
+          "jobs_commit": 28,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 53,
+          "company_id": "C12",
+          "company": "Zaqatala Fındıq Emalı",
+          "certificate": "TS-2024-053",
+          "invest_commit_azn": 1300000,
+          "jobs_commit": 36,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 54,
+          "company_id": "C13",
+          "company": "Xaçmaz Konserv MMC",
+          "certificate": "TS-2024-054",
+          "invest_commit_azn": 2100000,
+          "jobs_commit": 55,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 55,
+          "company_id": "C14",
+          "company": "Masallı Tikinti Materialları",
+          "certificate": "TS-2024-055",
+          "invest_commit_azn": 1600000,
+          "jobs_commit": 38,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 56,
+          "company_id": "C15",
+          "company": "Ağdam Aqropark MMC",
+          "certificate": "TS-2024-056",
+          "invest_commit_azn": 2800000,
+          "jobs_commit": 70,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 57,
+          "company_id": "C16",
+          "company": "Göyçay Nar Emalı",
+          "certificate": "TS-2024-057",
+          "invest_commit_azn": 800000,
+          "jobs_commit": 22,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 58,
+          "company_id": "C17",
+          "company": "Füzuli Günəş Enerji MMC",
+          "certificate": "TS-2024-058",
+          "invest_commit_azn": 3400000,
+          "jobs_commit": 26,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 59,
+          "company_id": "C18",
+          "company": "Salyan Pambıq Emalı",
+          "certificate": "TS-2024-059",
+          "invest_commit_azn": 1450000,
+          "jobs_commit": 48,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 60,
+          "company_id": "C19",
+          "company": "Tovuz Süd Məhsulları",
+          "certificate": "TS-2024-060",
+          "invest_commit_azn": 900000,
+          "jobs_commit": 31,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        },
+        {
+          "_row": 61,
+          "company_id": "C20",
+          "company": "Lerik Bal Kooperativi",
+          "certificate": "TS-2024-061",
+          "invest_commit_azn": 350000,
+          "jobs_commit": 12,
+          "commit_deadline": "2025-12-31",
+          "asset_lock_years": 5,
+          "contact_person": "—",
+          "_gen": true
+        }
+      ]
+    }
+  }
+}

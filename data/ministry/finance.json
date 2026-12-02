@@ -1,0 +1,17 @@
+{
+  "department": "Maliyyə",
+  "agent": "Maliyyə agenti",
+  "database": "fin_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": ["bank_account"],
+  "tables": {
+    "project_budgets": {
+      "source": "budget_execution_2026.xlsx",
+      "rows": [
+        {"_row": 4, "project": "rip", "budget_azn": 2400000, "spent_azn": 1490000, "planned_to_date_azn": 1320000, "bank_account": "***"},
+        {"_row": 5, "project": "mon", "budget_azn": 180000, "spent_azn": 121000, "planned_to_date_azn": 135000, "bank_account": "***"},
+        {"_row": 6, "project": "kob", "budget_azn": 5000000, "spent_azn": 900000, "planned_to_date_azn": 1100000, "bank_account": "***"}
+      ]
+    }
+  }
+}

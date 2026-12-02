@@ -1,0 +1,16 @@
+{
+  "department": "Rəqəmsal həllər",
+  "agent": "Rəqəmsal həllər agenti",
+  "database": "digital_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": ["contractor_rate_azn"],
+  "tables": {
+    "integration_tests": {
+      "source": "portal_tests.xlsx",
+      "rows": [
+        {"_row": 7, "project": "rip", "module": "Ödəniş modulu", "date": "2026-12-01", "scenarios_total": 8, "scenarios_passed": 5, "retest": "2026-12-03", "contractor_rate_azn": "***"},
+        {"_row": 8, "project": "rip", "module": "Gömrük bəyannaməsi inteqrasiyası", "date": "2026-11-28", "scenarios_total": 6, "scenarios_passed": 6, "retest": "", "contractor_rate_azn": "***"}
+      ]
+    }
+  }
+}

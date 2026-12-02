@@ -1,0 +1,342 @@
+{
+  "department": "Monitorinq",
+  "agent": "Monitorinq agenti",
+  "database": "monitor_db",
+  "note": "SİNTETİK DATA — aktlar uydurmadır. Bəziləri kağızdan skan edilib (OCR)",
+  "confidential": [
+    "inspector"
+  ],
+  "tables": {
+    "site_acts": {
+      "source": "monitoring_acts/",
+      "rows": [
+        {
+          "_row": 1,
+          "company_id": "C1",
+          "act": "MA-2026-114",
+          "date": "2026-11-19",
+          "actual_invest_azn": 1500000,
+          "equipment_installed_pct": 40,
+          "scanned": true,
+          "ocr_confidence": 0.89,
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 2,
+          "company_id": "C2",
+          "act": "MA-2026-122",
+          "date": "2026-11-05",
+          "actual_invest_azn": 1900000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-08"
+        },
+        {
+          "_row": 3,
+          "company_id": "C3",
+          "act": "MA-2026-131",
+          "date": "2026-10-22",
+          "actual_invest_azn": 2300000,
+          "equipment_installed_pct": 85,
+          "scanned": true,
+          "ocr_confidence": 0.93,
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 4,
+          "company_id": "C4",
+          "act": "MA-2026-135",
+          "date": "2026-10-14",
+          "actual_invest_azn": 950000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-05"
+        },
+        {
+          "_row": 5,
+          "company_id": "C5",
+          "act": "MA-2026-138",
+          "date": "2026-11-02",
+          "actual_invest_azn": 1250000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-08"
+        },
+        {
+          "_row": 6,
+          "company_id": "C6",
+          "act": "MA-2026-141",
+          "date": "2026-11-11",
+          "actual_invest_azn": 1520000,
+          "equipment_installed_pct": 95,
+          "scanned": true,
+          "ocr_confidence": 0.91,
+          "inspector": "İ-05"
+        },
+        {
+          "_row": 7,
+          "company_id": "C7",
+          "act": "MA-2026-144",
+          "date": "2026-11-25",
+          "actual_invest_azn": 3050000,
+          "equipment_installed_pct": 98,
+          "scanned": false,
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 8,
+          "company_id": "C9",
+          "act": "MA-2026-150",
+          "date": "2026-11-01",
+          "actual_invest_azn": 1090000,
+          "equipment_installed_pct": 100,
+          "scanned": true,
+          "inspector": "İ-01",
+          "_gen": true,
+          "ocr_confidence": 0.9
+        },
+        {
+          "_row": 9,
+          "company_id": "C10",
+          "act": "MA-2026-151",
+          "date": "2026-10-03",
+          "actual_invest_azn": 1760000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-02",
+          "_gen": true
+        },
+        {
+          "_row": 10,
+          "company_id": "C11",
+          "act": "MA-2026-152",
+          "date": "2026-11-05",
+          "actual_invest_azn": 960000,
+          "equipment_installed_pct": 95,
+          "scanned": false,
+          "inspector": "İ-03",
+          "_gen": true
+        },
+        {
+          "_row": 11,
+          "company_id": "C12",
+          "act": "MA-2026-153",
+          "date": "2026-10-07",
+          "actual_invest_azn": 1240000,
+          "equipment_installed_pct": 95,
+          "scanned": true,
+          "inspector": "İ-04",
+          "_gen": true,
+          "ocr_confidence": 0.87
+        },
+        {
+          "_row": 12,
+          "company_id": "C13",
+          "act": "MA-2026-154",
+          "date": "2026-11-09",
+          "actual_invest_azn": 2050000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-05",
+          "_gen": true
+        },
+        {
+          "_row": 13,
+          "company_id": "C14",
+          "act": "MA-2026-155",
+          "date": "2026-10-11",
+          "actual_invest_azn": 1550000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-06",
+          "_gen": true
+        },
+        {
+          "_row": 14,
+          "company_id": "C15",
+          "act": "MA-2026-156",
+          "date": "2026-11-13",
+          "actual_invest_azn": 2980000,
+          "equipment_installed_pct": 98,
+          "scanned": true,
+          "inspector": "İ-07",
+          "_gen": true,
+          "ocr_confidence": 0.89
+        },
+        {
+          "_row": 15,
+          "company_id": "C16",
+          "act": "MA-2026-157",
+          "date": "2026-10-15",
+          "actual_invest_azn": 780000,
+          "equipment_installed_pct": 100,
+          "scanned": false,
+          "inspector": "İ-08",
+          "_gen": true
+        },
+        {
+          "_row": 16,
+          "company_id": "C17",
+          "act": "MA-2026-158",
+          "date": "2026-11-17",
+          "actual_invest_azn": 3500000,
+          "equipment_installed_pct": 95,
+          "scanned": false,
+          "inspector": "İ-09",
+          "_gen": true
+        },
+        {
+          "_row": 17,
+          "company_id": "C18",
+          "act": "MA-2026-159",
+          "date": "2026-10-19",
+          "actual_invest_azn": 1500000,
+          "equipment_installed_pct": 100,
+          "scanned": true,
+          "inspector": "İ-01",
+          "_gen": true,
+          "ocr_confidence": 0.94
+        },
+        {
+          "_row": 18,
+          "company_id": "C19",
+          "act": "MA-2026-160",
+          "date": "2026-11-21",
+          "actual_invest_azn": 870000,
+          "equipment_installed_pct": 98,
+          "scanned": false,
+          "inspector": "İ-02",
+          "_gen": true
+        },
+        {
+          "_row": 19,
+          "company_id": "C20",
+          "act": "MA-2026-161",
+          "date": "2026-10-23",
+          "actual_invest_azn": 340000,
+          "equipment_installed_pct": 95,
+          "scanned": false,
+          "inspector": "İ-03",
+          "_gen": true
+        }
+      ]
+    },
+    "act_notes": {
+      "source": "inspector_notes.docx",
+      "rows": [
+        {
+          "_row": 501,
+          "company_id": "C1",
+          "date": "2026-11-19",
+          "note": "Sexdə idxal olunmuş toxuculuq dəzgahlarının təxminən 40%-i quraşdırılıb, qalanları qutularda anbarda saxlanılır. İşçi sayı öhdəlikdən xeyli azdır.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 502,
+          "company_id": "C1",
+          "date": "2026-11-19",
+          "note": "Rəhbərlik quraşdırmanın maliyyə çətinliyi səbəbindən dayandığını bildirdi. Yazılı izahat istənildi.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 503,
+          "company_id": "C2",
+          "date": "2026-11-05",
+          "note": "Emal xətti tam işləyir, investisiya öhdəliyi icra olunub. İkinci növbə hələ açılmayıb, buna görə iş yeri sayı plandan azdır.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 504,
+          "company_id": "C3",
+          "date": "2026-10-22",
+          "note": "Hidravlik pres HP-800 sexdə görünmədi. Rəhbərlik presin təmirə göndərildiyini bildirdi, sənəd təqdim olunmadı.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 505,
+          "company_id": "C3",
+          "date": "2026-10-22",
+          "note": "Digər avadanlıqlar quraşdırılıb və işləyir, investisiyanın məbləği öhdəlikdən çoxdur.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 506,
+          "company_id": "C4",
+          "date": "2026-10-14",
+          "note": "Çay qablaşdırma xətti tam işləkdir, öhdəliklər icra olunub.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 507,
+          "company_id": "C6",
+          "date": "2026-11-11",
+          "note": "Meyvə şirəsi xətti işləyir, soyuducu kamera quraşdırılması sonuncu mərhələdədir.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 508,
+          "company_id": "C7",
+          "date": "2026-11-25",
+          "note": "Plastik qab istehsalı üç növbədə gedir. İnvestisiya demək olar tam icra olunub.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 509,
+          "company_id": "C9",
+          "date": "2026-11-01",
+          "note": "Mərmər kəsmə avadanlığı quraşdırılıb, yerli işçilər işə götürülüb.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 510,
+          "company_id": "C10",
+          "date": "2026-10-03",
+          "note": "Şərab zavodunda yeni dolum xətti istismara verilib.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 511,
+          "company_id": "C13",
+          "date": "2026-10-09",
+          "note": "Konserv xətti işləyir, mövsümi işçilərlə birlikdə işçi sayı öhdəlikdən çoxdur.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 512,
+          "company_id": "C15",
+          "date": "2026-10-13",
+          "note": "Aqroparkda istixanalar və anbar tikilib, avadanlıq tam quraşdırılıb.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 513,
+          "company_id": "C17",
+          "date": "2026-11-15",
+          "note": "Günəş panellərinin quraşdırılması tamamlanıb, stansiya şəbəkəyə qoşulub.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 514,
+          "company_id": "C18",
+          "date": "2026-11-17",
+          "note": "Pambıq emalı sexində avadanlıq işləyir, mövsüm bitdiyi üçün bir xətt dayanıb.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 515,
+          "company_id": "C20",
+          "date": "2026-10-21",
+          "note": "Kooperativin bal qablaşdırma sexi kiçikdir, amma öhdəliklər icra olunub.",
+          "inspector": "İ-12"
+        },
+        {
+          "_row": 516,
+          "company_id": "C8",
+          "date": "2026-12-02",
+          "note": "Mingəçevir Kabel MMC üzrə yerində baxış hələ keçirilməyib, 11.12-yə planlaşdırılıb.",
+          "inspector": "İ-12"
+        }
+      ]
+    }
+  }
+}

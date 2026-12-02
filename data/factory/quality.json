@@ -1,0 +1,108 @@
+{
+  "department": "Keyfiyyət",
+  "agent": "Keyfiyyət agenti",
+  "database": "quality_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": [],
+  "tables": {
+    "scrap": {
+      "source": "quality_dec.pdf",
+      "rows": [
+        {
+          "_row": 3,
+          "page": 1,
+          "batch": "B-1150",
+          "date": "2026-11-04",
+          "line": "L2",
+          "scrap_t": 0.2,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Zona 3 temperatur sapması",
+          "_gen": true
+        },
+        {
+          "_row": 4,
+          "page": 1,
+          "batch": "B-1155",
+          "date": "2026-11-09",
+          "line": "L3",
+          "scrap_t": 0.1,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Uclarda çapaq",
+          "_gen": true
+        },
+        {
+          "_row": 5,
+          "page": 1,
+          "batch": "B-1160",
+          "date": "2026-11-13",
+          "line": "L1",
+          "scrap_t": 0.4,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Vakuum düşməsindən sonra ovallıq",
+          "_gen": true
+        },
+        {
+          "_row": 6,
+          "page": 1,
+          "batch": "B-1165",
+          "date": "2026-11-18",
+          "line": "G1",
+          "scrap_t": 0.15,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Qranul ölçüsü qeyri-bərabər",
+          "_gen": true
+        },
+        {
+          "_row": 7,
+          "page": 1,
+          "batch": "B-1170",
+          "date": "2026-11-22",
+          "line": "L3",
+          "scrap_t": 0.25,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Soyutma kifayət etmədi",
+          "_gen": true
+        },
+        {
+          "_row": 8,
+          "page": 1,
+          "batch": "B-1175",
+          "date": "2026-11-27",
+          "line": "L3",
+          "scrap_t": 0.1,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Kəsik bucağı sapması",
+          "_gen": true
+        },
+        {
+          "_row": 1,
+          "page": 1,
+          "batch": "B-1188",
+          "date": "2026-11-30",
+          "line": "L1",
+          "scrap_t": 0.3,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Tıxanmadan sonra qeyri-bərabər divar qalınlığı"
+        },
+        {
+          "_row": 2,
+          "page": 1,
+          "batch": "B-1201",
+          "date": "2026-12-01",
+          "line": "L1-L3",
+          "scrap_t": 2.1,
+          "material_cost_azn_t": 2300,
+          "recovery": 0.5,
+          "cause": "Yenidən işə salınmada ölçü sapması"
+        }
+      ]
+    }
+  }
+}

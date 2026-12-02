@@ -1,0 +1,233 @@
+{
+  "department": "Satınalma",
+  "agent": "Satınalma agenti",
+  "database": "supply_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": [
+    "unit_price_azn"
+  ],
+  "tables": {
+    "purchase_orders": {
+      "source": "purchase_orders.csv",
+      "rows": [
+        {
+          "_row": 77,
+          "po": "PO-771",
+          "part": "DF-200",
+          "item": "Qurutucu filtr dəsti",
+          "qty": 2,
+          "ordered": "2026-10-30",
+          "promised": "2026-11-14",
+          "status": "gecikir",
+          "supplier": "Tədarükçü-A",
+          "unit_price_azn": 640,
+          "project": ""
+        },
+        {
+          "_row": 80,
+          "po": "PO-780",
+          "part": "EP-4",
+          "item": "Elektrik paneli (Xətt-4)",
+          "qty": 1,
+          "ordered": "2026-10-15",
+          "promised": "2026-11-26",
+          "status": "gecikir",
+          "supplier": "Tədarükçü-C",
+          "unit_price_azn": 48000,
+          "project": "x4"
+        },
+        {
+          "_row": 82,
+          "po": "PO-785",
+          "part": "MTR-12",
+          "item": "Enerji sayğacları (ISO 50001)",
+          "qty": 12,
+          "ordered": "2026-10-01",
+          "promised": "2026-10-20",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-B",
+          "unit_price_azn": 410,
+          "project": "iso"
+        },
+        {
+          "_row": 83,
+          "po": "PO-742",
+          "part": "DF-200",
+          "item": "Qurutucu filtr dəsti",
+          "qty": 2,
+          "ordered": "2026-05-02",
+          "promised": "2026-05-20",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-A",
+          "unit_price_azn": 610,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 84,
+          "po": "PO-760",
+          "part": "BELT-3",
+          "item": "Çəkici kəmər",
+          "qty": 4,
+          "ordered": "2026-10-20",
+          "promised": "2026-11-05",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-D",
+          "unit_price_azn": 95,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 85,
+          "po": "PO-763",
+          "part": "OIL-V2",
+          "item": "Vakuum nasos yağı",
+          "qty": 10,
+          "ordered": "2026-10-25",
+          "promised": "2026-11-08",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-B",
+          "unit_price_azn": 28,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 86,
+          "po": "PO-766",
+          "part": "PE-100",
+          "item": "PE xammal qranulu",
+          "qty": 120,
+          "ordered": "2026-11-01",
+          "promised": "2026-11-15",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-E",
+          "unit_price_azn": 1980,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 87,
+          "po": "PO-774",
+          "part": "TC-3",
+          "item": "Termocüt dəsti",
+          "qty": 6,
+          "ordered": "2026-11-04",
+          "promised": "2026-11-12",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-B",
+          "unit_price_azn": 75,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 88,
+          "po": "PO-777",
+          "part": "BRG-6",
+          "item": "Mühərrik rulmanı",
+          "qty": 2,
+          "ordered": "2026-11-20",
+          "promised": "2026-12-05",
+          "status": "yoldadır",
+          "supplier": "Tədarükçü-D",
+          "unit_price_azn": 160,
+          "project": "",
+          "_gen": true
+        },
+        {
+          "_row": 89,
+          "po": "PO-783",
+          "part": "EXT-4",
+          "item": "Ekstruziya xətti (Xətt-4)",
+          "qty": 1,
+          "ordered": "2026-07-10",
+          "promised": "2026-11-25",
+          "status": "çatdırılıb",
+          "supplier": "Tədarükçü-F",
+          "unit_price_azn": 940000,
+          "project": "x4",
+          "_gen": true
+        },
+        {
+          "_row": 90,
+          "po": "PO-788",
+          "part": "PE-100",
+          "item": "PE xammal qranulu",
+          "qty": 120,
+          "ordered": "2026-11-25",
+          "promised": "2026-12-10",
+          "status": "yoldadır",
+          "supplier": "Tədarükçü-E",
+          "unit_price_azn": 1980,
+          "project": "",
+          "_gen": true
+        }
+      ]
+    },
+    "stock": {
+      "source": "stock.csv",
+      "rows": [
+        {
+          "_row": 12,
+          "item": "PE xammal qranulu",
+          "part": "PE-100",
+          "qty": 412,
+          "unit": "t",
+          "min": 150
+        },
+        {
+          "_row": 19,
+          "item": "Qurutucu filtr dəsti",
+          "part": "DF-200",
+          "qty": 0,
+          "unit": "ədəd",
+          "min": 2
+        },
+        {
+          "_row": 20,
+          "item": "PPR xammal qranulu",
+          "part": "PPR-80",
+          "qty": 96,
+          "unit": "t",
+          "min": 40,
+          "_gen": true
+        },
+        {
+          "_row": 21,
+          "item": "Çəkici kəmər",
+          "part": "BELT-3",
+          "qty": 2,
+          "unit": "ədəd",
+          "min": 1,
+          "_gen": true
+        },
+        {
+          "_row": 22,
+          "item": "Vakuum nasos yağı",
+          "part": "OIL-V2",
+          "qty": 6,
+          "unit": "l",
+          "min": 4,
+          "_gen": true
+        },
+        {
+          "_row": 23,
+          "item": "Termocüt dəsti",
+          "part": "TC-3",
+          "qty": 5,
+          "unit": "ədəd",
+          "min": 2,
+          "_gen": true
+        },
+        {
+          "_row": 24,
+          "item": "Mühərrik rulmanı",
+          "part": "BRG-6",
+          "qty": 0,
+          "unit": "ədəd",
+          "min": 1,
+          "_gen": true
+        }
+      ]
+    }
+  }
+}

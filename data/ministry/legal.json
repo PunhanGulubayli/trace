@@ -1,0 +1,16 @@
+{
+  "department": "Hüquq",
+  "agent": "Hüquq agenti",
+  "database": "legal_db",
+  "note": "SİNTETİK DATA — hakaton nümayişi üçün uydurulub",
+  "confidential": ["internal_comment"],
+  "tables": {
+    "drafts": {
+      "source": "legal_drafts.xlsx",
+      "rows": [
+        {"_row": 9, "draft": "QL-2026-77", "project": "rip", "title": "Rəqəmsal İxrac Portalının əsasnaməsi", "stage": "Ədliyyə rəyində", "opinion_deadline": "2026-12-04", "document": "ilkin rəy kağız məktub kimi gəlib, sistemdə yoxdur", "internal_comment": "—"},
+        {"_row": 12, "draft": "HR-2026-15", "project": "mon", "title": "Öhdəlik pozuntusu üzrə hüquqi rəy (2 şirkət)", "stage": "hazırlanır", "opinion_deadline": "2026-12-07", "document": "", "internal_comment": "—"}
+      ]
+    }
+  }
+}
