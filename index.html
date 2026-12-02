@@ -496,6 +496,14 @@ body[data-page="ask"] .foot{display:none}
   .seg button{padding:0 9px;font-size:12.5px}
   .brand b{font-size:17px}
 }
+.aitoggle{display:flex;gap:12px;align-items:center;margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--paper-2);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.aitoggle input{position:absolute;opacity:0;width:1px;height:1px}
+.aitoggle .sw{flex:none;width:46px;height:28px;border-radius:999px;background:var(--line-2);position:relative;transition:background .2s}
+.aitoggle .sw::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
+.aitoggle input:checked+.sw{background:var(--ink)}
+.aitoggle input:checked+.sw::after{transform:translateX(18px);background:var(--lime)}
+.aitoggle input:focus-visible+.sw{outline:2px solid var(--ink);outline-offset:2px}
+.aitoggle b{display:block;font-size:14px}.aitoggle small{font-size:12px;color:var(--muted)}
 /* chat composer always pinned to the bottom of the screen */
 body[data-page="ask"] .composer{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:14px max(16px,env(safe-area-inset-left,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px));background:linear-gradient(to bottom,rgba(236,235,228,0),var(--stage) 22px)}
 body[data-page="ask"] .composer>*{max-width:860px;margin-left:auto;margin-right:auto}
@@ -668,7 +676,7 @@ const AI_DEF={model:'gpt-5-mini',embModel:'text-embedding-3-small'};
 let AI = {key:'',model:AI_DEF.model,embModel:AI_DEF.embModel};
 try{ const s=localStorage.getItem('trace:ai'); if(s){ const o=JSON.parse(s)||{};
   if(o.provider!=='openai'){ localStorage.removeItem('trace:ai'); }
-  else { AI.key=o.key||''; AI.model=o.model||AI_DEF.model; AI.embModel=o.embModel||AI_DEF.embModel; } } }catch(e){}
+  else { AI.saved=o.key||''; AI.on=o.on!==false; AI.key=AI.on?AI.saved:''; AI.model=o.model||AI_DEF.model; AI.embModel=o.embModel||AI_DEF.embModel; } } }catch(e){}
 
 /* ================= HELPERS ================= */
 const $=s=>document.querySelector(s);
@@ -1381,19 +1389,22 @@ zone.addEventListener('dragleave',()=>zone.classList.remove('over'));
 zone.addEventListener('drop',e=>{e.preventDefault();zone.classList.remove('over');fromFile(e.dataTransfer.files[0]);});
 
 /* ================= AI SETTINGS (OpenAI only) ================= */
-function renderAiChip(){ const c=$('#aiChip'); c.classList.toggle('on',!!AI.key); const t=AI.key?`AI: OpenAI ${AI.model}`:'AI: lokal'; c.querySelector('span').textContent=t; c.setAttribute('aria-label',t+' · ayarlar'); c.title=t; }
-function saveAI(){ try{localStorage.setItem('trace:ai',JSON.stringify({provider:'openai',key:AI.key,model:AI.model,embModel:AI.embModel}));}catch(e){} CACHE.clear(); Object.values(VEC).forEach(v=>{v.embFail=false;}); renderAiChip(); }
+function renderAiChip(){ const c=$('#aiChip'); c.classList.toggle('on',!!AI.key); const t=AI.key?`AI: OpenAI ${AI.model}`:(AI.saved?'AI: OpenAI qoşulub · söndürülüb':'AI: lokal'); c.querySelector('span').textContent=t; c.setAttribute('aria-label',t+' · ayarlar'); c.title=t; }
+function saveAI(){ AI.key=AI.on?(AI.saved||''):''; try{localStorage.setItem('trace:ai',JSON.stringify({provider:'openai',key:AI.saved||'',on:AI.on,model:AI.model,embModel:AI.embModel}));}catch(e){} CACHE.clear(); Object.values(VEC).forEach(v=>{v.embFail=false;}); renderAiChip(); }
 function openAISettings(){
   openModal('AI qoşulması (könüllü)','OpenAI API',`<p class="note" style="color:var(--ink-2);font-size:14px">TRACE açarsız da tam işləyir: rəqəmləri və araşdırmanı lokal qaydalar edir. OpenAI qoşulsa, cavaba təbii dildə izah əlavə olunur və axtarış embedding-lərə keçir. Model yalnız tapılan mənbələri görür.</p>
    <ol class="list" style="margin-top:10px"><li>platform.openai.com/api-keys ünvanında açar yaradın.</li><li>Açarı aşağıya yapışdırın. O yalnız bu brauzerdə saxlanır.</li></ol>
-   <div class="field"><label class="label" for="aiKey">API açarı</label><input id="aiKey" type="password" value="${esc(AI.key)}" autocomplete="off" placeholder="sk-…"></div>
+   <label class="aitoggle" for="aiOn"><input type="checkbox" id="aiOn" ${AI.on!==false?'checked':''}><span class="sw"></span><span><b>OpenAI aktivdir</b><small>Söndürəndə açar qalır, amma cavabları lokal mühərrik verir</small></span></label>
+   <div class="field"><label class="label" for="aiKey">API açarı</label><input id="aiKey" type="password" value="${esc(AI.saved||'')}" autocomplete="off" placeholder="sk-…"></div>
    <div class="field"><label class="label" for="aiModel">Cavab modeli</label><input id="aiModel" value="${esc(AI.model)}"></div>
    <div class="field"><label class="label" for="aiEmb">Embedding modeli</label><input id="aiEmb" value="${esc(AI.embModel)}"></div>
    <div style="display:flex;gap:8px;margin-top:16px;flex-wrap:wrap"><button type="button" class="btn lime" id="aiSave">Yadda saxla</button><button type="button" class="btn alt" id="aiTest">Bağlantını yoxla</button><button type="button" class="btn alt" id="aiDel">Açarı sil</button></div>
    <p class="note" id="aiTestOut" style="margin-top:10px"></p>`);
   const readForm=()=>({key:$('#aiKey').value.trim(),model:$('#aiModel').value.trim()||AI_DEF.model,embModel:$('#aiEmb').value.trim()||AI_DEF.embModel});
-  $('#aiSave').onclick=()=>{ AI=Object.assign(AI,readForm()); saveAI(); closeModal(); };
-  $('#aiDel').onclick=()=>{ AI.key=''; saveAI(); closeModal(); };
+  const applyForm=()=>{ const f=readForm(); AI.saved=f.key; AI.model=f.model; AI.embModel=f.embModel; AI.on=$('#aiOn').checked; saveAI(); };
+  $('#aiOn').onchange=()=>{ applyForm(); };
+  $('#aiSave').onclick=()=>{ applyForm(); closeModal(); };
+  $('#aiDel').onclick=()=>{ AI.saved=''; AI.key=''; saveAI(); closeModal(); };
   $('#aiTest').onclick=async()=>{
     const out=$('#aiTestOut'); const prev=AI; AI=Object.assign({},AI,readForm());
     if(!AI.key){ out.textContent='Əvvəlcə açarı daxil edin.'; AI=prev; return; }

@@ -316,6 +316,23 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 .vs li{font-size:40px}
 .sres .rc:first-child{background:var(--paper);box-shadow:var(--shadow)}
 .svid .vid-frame{height:820px;margin-top:0}
+.con{display:grid;grid-template-columns:1fr 420px 520px;gap:40px;align-items:center;margin-top:50px}
+.srcs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.src{background:var(--paper);border-radius:22px;padding:22px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
+.src b{font-family:var(--f-display);font-size:32px;letter-spacing:-.02em}
+.src span{font-family:var(--f-mono);font-size:16px;color:var(--muted)}
+.mid{text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.plug{background:var(--lime);font-family:var(--f-display);font-weight:800;font-size:36px;padding:26px 34px;border-radius:26px;position:relative}
+.plug::before,.plug::after{content:"";position:absolute;top:50%;width:40px;height:4px;background:var(--ink)}
+.plug::before{right:100%}.plug::after{left:100%}
+.mid p{margin:0;font-size:22px;line-height:1.45;color:var(--ink-2)}
+.mid code{font-family:var(--f-mono);font-size:18px;background:var(--paper);padding:2px 8px;border-radius:6px}
+.dst{display:flex;flex-direction:column;gap:22px}
+.orchx{background:var(--ink);color:#FAF9F5;font-family:var(--f-display);font-size:44px;font-weight:800;line-height:1.05;padding:34px;border-radius:28px;text-align:center;box-shadow:0 0 0 10px rgba(217,255,92,.35)}
+.newdep{border:3px dashed var(--line-2);border-radius:24px;padding:22px 26px}
+.newdep span{font-family:var(--f-display);font-size:28px;font-weight:700}
+.newdep pre{font-family:var(--f-mono);font-size:18px;background:var(--paper);border-radius:12px;padding:14px 16px;margin:12px 0}
+.newdep small{font-family:var(--f-mono);font-size:15px;color:var(--muted);letter-spacing:.06em}
 .close .logos{display:flex;gap:16px;margin-top:22px;align-items:center}
 .close .logos img{height:84px;width:auto;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:var(--shadow)}
 
@@ -454,6 +471,27 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
     <div class="sc" data-in style="--d:1.4"><span class="k">Keş</span><b>Versiyalı keş</b><p>Mənbə dəyişəndə özü silinir</p></div>
     <div class="sc" data-in style="--d:1.5"><span class="k">Keyfiyyət</span><b>20/20 test</b><p>Mənbə dəqiqliyi ölçülür</p></div>
     <div class="sc lime" data-in style="--d:1.6"><span class="k">Real sistem</span><b>MCP + on-prem</b><p>Hər şöbə = bir MCP server</p></div>
+  </div>
+</section>
+
+<!-- 7 CONNECTORS -->
+<section class="slide scon">
+  <div class="label" data-in>Konnektorlar</div>
+  <h2 data-in style="--d:.1;font-size:84px;margin-top:12px">Data hansı formatda olsa, <mark>qoşulur.</mark></h2>
+  <div class="con">
+    <div class="srcs">
+      <div class="src" data-in style="--d:.25"><b>Qovluq</b><span>Excel · CSV · PDF · Word</span></div>
+      <div class="src" data-in style="--d:.32"><b>SQL baza</b><span>PostgreSQL · MySQL · MS SQL</span></div>
+      <div class="src" data-in style="--d:.39"><b>ERP / API</b><span>1C · SAP · CRM</span></div>
+      <div class="src" data-in style="--d:.46"><b>Sensorlar</b><span>SCADA tarixçəsi</span></div>
+      <div class="src" data-in style="--d:.53"><b>E-poçt</b><span>Outlook · Exchange</span></div>
+      <div class="src" data-in style="--d:.60"><b>Kağız</b><span>Şəkil → OCR</span></div>
+    </div>
+    <div class="mid" data-in style="--d:.7"><div class="plug">MCP konnektor</div><p>Hər format üçün adapter.<br>Orkestratora eyni dil:<br><code>axtar()</code> · <code>gətir()</code> · <code>sənəd()</code></p></div>
+    <div class="dst" data-in style="--d:.85"><div class="orchx">TRACE<br>Orkestrator</div>
+      <div class="newdep"><span>+ Yeni departament</span><pre>konnektor: sql
+ünvan: logistika-db
+məxfi: [maaş, qiymət]</pre><small>Kod yox — konfiqurasiya</small></div></div>
   </div>
 </section>
 
