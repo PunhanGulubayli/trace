@@ -105,7 +105,17 @@ main{flex:1;padding-top:22px;padding-bottom:36px;overflow-x:clip;width:100%}
 .feat{border:0;background:var(--paper);border-radius:var(--r-lg);box-shadow:inset 0 0 0 1px var(--line),var(--shadow-s);padding:22px 22px 22px;text-align:left;display:flex;flex-direction:column;gap:6px;min-height:200px;position:relative;min-width:0}
 .feat .ti{width:56px;height:56px;border-radius:16px;background:var(--tint);display:grid;place-items:center;margin-bottom:auto}
 .feat .ti svg{width:27px;height:27px}
-.feat.primary .ti{background:var(--lime)}
+.feat:hover .ti,.feat:focus-visible .ti{background:var(--lime)}
+.conns{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:14px}
+.conn{background:var(--paper);border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);padding:16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.conn b{font-family:var(--f-display);font-size:18px}
+.conn small{font-size:12.5px;color:var(--muted)}
+.ctype{align-self:flex-start;font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;background:var(--ink);color:var(--lime);padding:3px 9px;border-radius:999px;margin-bottom:6px}
+.cstat{margin-top:8px;font-size:12px;color:var(--run);display:flex;gap:6px;align-items:center}.cstat i{width:7px;height:7px;border-radius:50%;background:var(--run)}
+.conn.add{border:2px dashed var(--line-2);box-shadow:none;background:none;grid-column:1/-1}
+.addf{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.addf input,.addf select{min-height:40px;border:0;border-radius:10px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);padding:0 12px;font-size:14px;min-width:0;flex:1 1 140px}
+.cfg{font-family:var(--f-mono);font-size:12.5px;background:var(--paper);border-radius:12px;padding:12px 14px;margin:12px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .feat b{font-family:var(--f-display);font-size:26px;font-weight:800;letter-spacing:-.025em;margin-top:18px;line-height:1.1}
 .feat small{font-size:14px;color:var(--muted);line-height:1.35}
 .feat .arr{position:absolute;top:22px;right:20px;width:20px;height:20px;color:var(--muted)}
@@ -552,7 +562,7 @@ body[data-page="ask"] .chat{min-height:0;padding-bottom:110px}
       <button type="button" class="feat" data-nav="projects"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="4" rx="1.5"/><rect x="3" y="10" width="12" height="4" rx="1.5"/><rect x="3" y="16" width="15" height="4" rx="1.5"/></svg></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg><b>Layihələr</b><small>Hər layihə bütün departamentlər üzrə</small></button>
       <button type="button" class="feat primary" data-nav="ask"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg><b>Sual ver</b><small>Bütün bazalardan sübutlu cavab</small></button>
       <button type="button" class="feat" data-nav="upload"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg><b>Kağız sənəd</b><small>Şəkil çək, OCR bazaya yazsın</small></button>
-      <button type="button" class="feat" data-nav="data"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5.5" rx="8" ry="2.8"/><path d="M4 5.5v13c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8v-13M4 12c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8"/></svg></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg><b>Bazalar</b><small>Departament dataları və keyfiyyət</small></button>
+      <button type="button" class="feat" data-nav="data"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5.5" rx="8" ry="2.8"/><path d="M4 5.5v13c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8v-13M4 12c0 1.5 3.6 2.8 8 2.8s8-1.3 8-2.8"/></svg></span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg><b>Bazalar</b><small>Data, konnektorlar, keyfiyyət</small></button>
     </nav>
     <a class="scrollhint" href="#anyT" aria-label="Aşağı: harada tətbiq olunur"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
     <section class="anywhere" aria-labelledby="anyT">
@@ -658,7 +668,7 @@ const MANIFEST = {
 };
 const QUESTIONS = {
   factory:['Dünən niyə 3 xətt eyni anda dayandı?','Bu dayanma bizə neçə manata başa gəldi?','Belə dayanma yenidən baş verə bilərmi?','Xətt-4 layihəsinin hüquq hissəsi nə yerdədir?','Bu həftə hansı son tarixlər var?','DF-200 filtr sifarişi harada qalıb?'],
-  ministry:['Hansı təşviq sənədi sahibləri öhdəliklərini yerinə yetirmir?','Abşeron Tekstil öhdəliyini niyə pozur?','Rəqəmsal İxrac Portalının texniki hissəsi nə yerdədir?','Hansı layihələrdə risk var?','Bu həftə hansı son tarixlər var?']
+  ministry:['Hansı təşviq sənədi sahibləri öhdəliklərini yerinə yetirmir?','Abşeron Tekstil öhdəliyini niyə pozur?','Abşeron Tekstilin VÖEN-i və gəliri nə qədərdir?','Rəqəmsal İxrac Portalının texniki hissəsi nə yerdədir?','Hansı layihələrdə risk var?','Bu həftə hansı son tarixlər var?']
 };
 const SAMPLE = {
   factory:{lines:['MƏHKƏMƏ İCLASI HAQQINDA BİLDİRİŞ','','İş № 2-1/447/2026','Layihə: Xətt-4 genişləndirmə','Tərəflər: Xəzər Polimer Zavodu','və Qonşu Logistika MMC','Mübahisə: torpaq icarəsi','İclas tarixi: 04.12.2026','Saat: 11:00, zal 3','','Hakim: ____________']},
@@ -948,8 +958,38 @@ async function answerSearch(q){
 }
 function summ(rec){ return Object.entries(rec).filter(([k])=>!k.startsWith('_')).map(([k,v])=>`${k}: ${v}`).join(' · ').slice(0,260); }
 
+/* ===== confidential-field guard: say WHERE it lives, never WHAT it is ===== */
+const CONF_KW=[
+  [/(maas|emek haqq|payroll|salary)/,['salary','payroll','payroll_total_azn'],'maaş məlumatı'],
+  [/(voen|tin\b|vergi nomre)/,['tin'],'VÖEN'],
+  [/(gelir|dovriyye|revenue)/,['revenue_azn'],'gəlir / dövriyyə'],
+  [/(vahid qiymet|alis qiymet|qiymeti|unit.?price)/,['unit_price_azn'],'alış qiyməti'],
+  [/(bank hesab|hesab nomre|iban)/,['bank_account','bank_accounts'],'bank hesabı'],
+  [/(isci(lerin)? ad|operator(lar)?(in)? ad|sexsi|fin kod|personal)/,['employee_names','personal_id','operator_ids'],'şəxsi məlumat'],
+  [/(texnik(in)? ad|kim temir)/,['technician'],'texnikin adı'],
+  [/(vekil|hüquqsunas haqq|huquqsunas haqq|lawyer)/,['lawyer_fee_azn'],'hüquqşünas haqqı'],
+  [/(elaqe sexs|contact)/,['contact_person','client_contact'],'əlaqə şəxsi'],
+  [/(inspektor|mufettis)/,['inspector'],'müfəttişin adı'],
+  [/(podratci(nin)? (haqq|qiymet|tarif)|contractor)/,['contractor_rate_azn'],'podratçı tarifi'],
+  [/(saziş sertleri|sazis sertleri|muqavile sertleri|grant)/,['grant_agreement_terms'],'saziş şərtləri'],
+  [/(daxili (rey|serh|qeyd)|internal)/,['internal_comment'],'daxili şərh'],
+];
+function answerConfidential(q){
+  const nq=norm(q);
+  for(const [re,fields,label] of CONF_KW){
+    if(!re.test(nq)) continue;
+    const owners=Object.values(W().depts).filter(d=>d.confidential.some(c=>fields.includes(c)));
+    if(!owners.length) continue;
+    const names=owners.map(d=>`<b>${esc(d.department)}</b> (${esc(d.database)})`).join(', ');
+    const say=`Bu sual <mark>məxfi məlumata</mark> aiddir: ${esc(label)}. Məlumat ${names} departamentinin bazasında saxlanılır, amma TRACE agentlərinin ona giriş icazəsi yoxdur və dəyəri göstərilmir. Lazımdırsa, həmin departamentə rəsmi sorğu ilə müraciət edin.`;
+    const html=`<div class="card enter"><h3>Niyə cavab verilmir?</h3><ul class="list"><li>Sütun departamentin öz siyasəti ilə kilidlidir: ${owners.map(d=>esc(d.confidential.filter(c=>fields.includes(c)).join(', '))).join('; ')}</li><li>Agent bu sütunu oxumur, LLM-ə və axtarış indeksinə də ötürmür.</li><li>Sorğu audit jurnalına yazılır.</li></ul></div>`;
+    return {say,big:{label:'Giriş',value:'Məxfi',sub:'yalnız departamentin özü görür'},html,facts:{confidential:true,label,owners:owners.map(d=>d.department)},cites:[],confidential:true};
+  }
+  return null;
+}
 function route(q){
   const nq=norm(q);
+  const cf=answerConfidential(q); if(cf) return cf;
   const pj=findProject(nq);
   if(pj&&/(layihe|budce|hisse|status|veziyyet|yerdedir)/.test(nq)) return answerProject(pj,findDept(nq));
   if(ws==='factory'){
@@ -1059,7 +1099,7 @@ async function ask(qIn){
     if(ws!==wsAt) return;
     bubble.innerHTML=answerBody(res,{hit:!!hit,ms,used:used.size,total:ds.length});
     markScrollers(bubble);
-    if(res&&AI.key) aiExplain(q,res,ck,bubble.querySelector('.aiout'));
+    if(res&&AI.key&&!res.confidential) aiExplain(q,res,ck,bubble.querySelector('.aiout'));
   } finally { busy=false; $('#go').disabled=false; }
 }
 async function aiExplain(q,res,ck,out){
@@ -1164,16 +1204,32 @@ function openFlow(pid,dept){
 }
 
 /* ================= DATA (#data) ================= */
+const CONN={prod_db:['SQL','PostgreSQL · istehsal sistemi (MES)'],energy_db:['SCADA','Sensor tarixçəsi'],maint_db:['API','Təmir sistemi (CMMS)'],supply_db:['Qovluq','SharePoint · Excel / CSV'],quality_db:['Qovluq','PDF hesabatlar'],fin_db:['ERP','1C mühasibat'],legal_db:['Qovluq + OCR','Sənəd qovluğu və skanlar'],invest_db:['Qovluq','Excel reyestr'],tax_db:['SQL','Vergi bazası (read-only)'],monitor_db:['Qovluq + OCR','Skan edilmiş aktlar'],digital_db:['API','Test sistemi']};
+const connOf=db=>CONN[db]||['Qovluq','Fayllar'];
+function renderConn(){
+  const ds=Object.values(W().depts);
+  $('#dbview').innerHTML=`<div class="dbhead"><div><div class="label">MCP konnektorları · ${ds.length} departament</div><h2>Konnektorlar</h2></div></div>
+   <p class="note" style="margin:0">Hər departamentin datası öz formatında qalır. Konnektor onu oxuyur və orkestratora eyni dildə verir: <code>axtar()</code> · <code>gətir()</code> · <code>sənəd()</code>.</p>
+   <div class="conns">${ds.map(d=>{const c=connOf(d.database);return `<div class="conn"><span class="ctype">${esc(c[0])}</span><b>${esc(d.department)}</b><small>${esc(c[1])}</small><span class="cstat"><i></i>qoşulub · yalnız oxuma</span></div>`;}).join('')}
+    <div class="conn add"><b>+ Yeni departament</b><small>Növ seçin, konfiqurasiya yaranır</small>
+     <div class="addf"><input id="cName" placeholder="Departament adı" value="Logistika"><select id="cType"><option>SQL</option><option>Qovluq</option><option>API</option><option>ERP</option><option>SCADA</option><option>Qovluq + OCR</option></select><button type="button" class="btn sm" id="cGen">Konfiqurasiya yarat</button></div>
+     <pre class="cfg" id="cCfg" hidden></pre></div></div>`;
+  $('#cGen').onclick=()=>{const n=$('#cName').value.trim()||'Yeni'; const t=$('#cType').value; const slug=norm(n).replace(/[^a-z0-9]+/g,'_');
+    const src={SQL:'postgres://'+slug+'-server/db  # read-only istifadəçi',Qovluq:'\\\\\\\\fileserver\\\\'+slug+'\\\\  # Excel, CSV, PDF',API:'https://'+slug+'.local/api  # token',ERP:'1c://'+slug+'  # read-only',SCADA:'historian://'+slug,'Qovluq + OCR':'\\\\\\\\fileserver\\\\'+slug+'\\\\skan\\\\'}[t];
+    const el=$('#cCfg'); el.hidden=false; el.textContent=`departament: ${n}\nagent: ${n} agenti\nkonnektor: ${t}\nmənbə: ${src}\nməxfi_sütunlar: [maaş, qiymət]\nicazə: yalnız oxuma\n\n✓ Mərkəzi sistemə toxunulmadı. Demo: real qoşulma edilmir.`;};
+}
 function renderData(){
   const keys=Object.keys(W().depts); if(!curDb||!(keys.includes(curDb)||curDb.startsWith('__'))) curDb=keys[0];
   const L=$('#dblist'); const prevX=L.scrollLeft;
   $('#dblist').innerHTML=keys.map(k=>{const d=W().depts[k];const n=Object.values(d.tables).reduce((a,t)=>a+t.rows.length,0)+(d.department==='Hüquq'?uploadsFor().length:0);
-    return `<button type="button" class="dbitem" data-db="${k}" aria-current="${k===curDb}"><b>${esc(d.department)}</b><span>${esc(d.database)} · ${n} qeyd</span></button>`;}).join('')+
+    return `<button type="button" class="dbitem" data-db="${k}" aria-current="${k===curDb}"><b>${esc(d.department)}</b><span>${esc(connOf(d.database)[0])} · ${n} qeyd</span></button>`;}).join('')+
+    `<button type="button" class="dbitem" data-db="__conn" aria-current="${curDb==='__conn'}"><b>Konnektorlar</b><span>+ yeni departament qoş</span></button>`+
     `<button type="button" class="dbitem" data-db="__projects" aria-current="${curDb==='__projects'}"><b>Layihə kartları</b><span>projects.json</span></button>`+
     `<button type="button" class="dbitem evalitem" data-db="__eval" aria-current="${curDb==='__eval'}"><b>Keyfiyyət yoxlaması</b><span>10 test sualı · mənbə dəqiqliyi</span></button>`;
   L.scrollLeft=prevX; const cur=$('#dblist [aria-current="true"]');
   if(cur&&L.scrollWidth>L.clientWidth){ const l=cur.offsetLeft, r=l+cur.offsetWidth; if(l<L.scrollLeft||r>L.scrollLeft+L.clientWidth) L.scrollLeft=Math.max(0,l-16); }
   if(curDb==='__eval'){ renderEval(); return; }
+  if(curDb==='__conn'){ renderConn(); return; }
   if(curDb==='__projects'){
     $('#dbview').innerHTML=`<div class="dbhead"><div><div class="label">data/${ws}/projects.json</div><h2>Layihə kartları</h2></div><a class="btn alt sm" href="data/${ws}/projects.json" target="_blank" rel="noopener">Faylı aç</a></div>
      <div class="synth clamp"><b>Sintetik data.</b> Layihə statusları departament bazalarından yığılır. Hər sətir bir departamentin həmin layihədəki vəziyyətidir.</div><button type="button" class="unclamp" data-unclamp>daha çox</button>
