@@ -301,7 +301,9 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 /* close slide */
 .close .me .ph{width:230px;height:230px;border:8px solid var(--lime)}
 .close .me b{font-size:56px}
-.close .me span{font-size:26px}
+.close .me span{font-size:26px;display:block}
+.close .logos{display:flex;gap:16px;margin-top:22px;align-items:center}
+.close .logos img{height:84px;width:auto;background:#fff;border-radius:14px;padding:8px 14px;box-shadow:var(--shadow)}
 
 @media (prefers-reduced-motion:reduce){.slide,[data-in],[data-pop]{animation:none!important;opacity:1!important;transform:none!important}}
 </style>
@@ -472,7 +474,7 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
     <div>
       <div class="label" data-in>TRACE</div>
       <h2 data-in style="--d:.1;margin-top:20px">Sual məlumata gedir.<br><mark>Cavab sübutla qayıdır.</mark></h2>
-      <div class="me" data-in style="--d:.4"><div class="ph" id="photo"><img src="assets/me.png" alt="Pünhan Qulubəyli"></div><div><b>Pünhan Qulubəyli</b><span>AI Engineer · TRACE</span></div></div>
+      <div class="me" data-in style="--d:.4"><div class="ph" id="photo"><img src="assets/me.jpg" alt="Pünhan Qulubəyli"></div><div><b>Pünhan Qulubəyli</b><span>Süni intellekt mühəndisi · MSTİM</span><div class="logos"><img src="assets/logo-mstim.jpg" alt="MSTİM"><img src="assets/logo-bano.png" alt="Bakı Ali Neft Məktəbi"></div></div></div>
     </div>
     <div class="qr panel" data-pop style="--d:.5"><div id="qrbox"></div><p>Özünüz yoxlayın<br><span id="qrurl" style="color:var(--muted);font-size:15px"></span></p></div>
   </div>
@@ -485,7 +487,7 @@ table.flags{width:100%;border-collapse:collapse;font-size:26px;margin-top:30px}
 <script>
 /* ==== CONFIG: deploy linki hazır olanda bura yazın ==== */
 const DEMO_URL = 'https://punhangulubayli.github.io/trace/';
-const PHOTO = 'assets/me.png';   // şəklinizi bu adla assets qovluğuna qoyun
+const PHOTO = 'assets/me.jpg';   // şəklinizi bu adla assets qovluğuna qoyun
 
 const stage=document.getElementById('stage');
 function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);stage.style.transform=`translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`;}
